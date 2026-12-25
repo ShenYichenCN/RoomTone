@@ -1,0 +1,6 @@
+[source.crates-io]
+replace-with="bundled"
+[source.bundled]
+directory="vendor"
+[net]
+offline=true

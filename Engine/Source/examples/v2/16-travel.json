@@ -1,0 +1,51 @@
+{
+  "schema": "roomtone.compute/2.0",
+  "method": "travel",
+  "input": {
+    "environment": {
+      "temperature_c": 20,
+      "humidity_pct": 50,
+      "pressure_kpa": 101.325
+    },
+    "source": [
+      {
+        "time_s": 0,
+        "pos_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "time_s": 2,
+        "pos_m": [
+          20,
+          0,
+          0
+        ]
+      }
+    ],
+    "receiver": [
+      {
+        "time_s": 0,
+        "pos_m": [
+          100,
+          0,
+          0
+        ]
+      },
+      {
+        "time_s": 2,
+        "pos_m": [
+          98,
+          0,
+          0
+        ]
+      }
+    ],
+    "sample_rate_hz": 48000,
+    "start_s": 0.5,
+    "frames": 256,
+    "hz": 1000
+  }
+}

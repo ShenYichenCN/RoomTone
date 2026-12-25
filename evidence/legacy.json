@@ -1,0 +1,81 @@
+{
+  "binary": "59963339acb80addea73b94a611cd561dcd6ca11753e4c6b66fc54218e22ea5f",
+  "system": "Windows-11-10.0.26300-SP0",
+  "tests": [
+    {
+      "name": "compare",
+      "elapsed_s": 0.169369800016284,
+      "rc": 0
+    },
+    {
+      "name": "physics",
+      "elapsed_s": 0.07883969997055829,
+      "rc": 0
+    },
+    {
+      "name": "high",
+      "elapsed_s": 0.24414700001943856,
+      "rc": 0
+    },
+    {
+      "name": "analysis",
+      "elapsed_s": 0.16018499998608604,
+      "rc": 0
+    },
+    {
+      "name": "coverage",
+      "elapsed_s": 0.1348174000158906,
+      "rc": 0
+    },
+    {
+      "name": "transport",
+      "elapsed_s": 1.1521267999778502,
+      "rc": 0
+    },
+    {
+      "name": "legacy2",
+      "elapsed_s": 0.14337850001174957,
+      "rc": 0
+    },
+    {
+      "name": "legacy4",
+      "elapsed_s": 0.29355910001322627,
+      "rc": 0
+    },
+    {
+      "name": "theory",
+      "elapsed_s": 0.1672281000064686,
+      "rc": 0
+    },
+    {
+      "name": "scheduler",
+      "elapsed_s": 0.9403426999924704,
+      "rc": 0
+    },
+    {
+      "name": "limits",
+      "elapsed_s": 0.7422768999822438,
+      "rc": 0
+    },
+    {
+      "name": "sdk",
+      "elapsed_s": 0.4368333999882452,
+      "rc": 0
+    },
+    {
+      "name": "abi",
+      "elapsed_s": 0.33428000001003966,
+      "rc": 0
+    },
+    {
+      "name": "external",
+      "elapsed_s": 0.1974147000000812,
+      "rc": 0
+    },
+    {
+      "name": "joint",
+      "elapsed_s": 1.895687599957455,
+      "rc": 0
+    }
+  ]
+}

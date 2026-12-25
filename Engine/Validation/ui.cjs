@@ -1,0 +1,58 @@
+const {chromium}=require('playwright-core'),fs=require('fs'),cp=require('child_process'),assert=require('assert/strict'),path=require('path')
+const [exe,out,kind]=process.argv.slice(2)
+const child=cp.spawn(exe,['serve-session'],{windowsHide:true})
+const dir=path.resolve(out)
+fs.mkdirSync(dir,{recursive:true})
+async function main(){
+let url=await new Promise(r=>child.stdout.once('data',x=>r(String(x).trim())))
+let browser=await chromium.launch({executablePath:kind==='chrome'?'C:/Program Files/Google/Chrome/Application/chrome.exe':'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true})
+try{
+let page=await browser.newPage({viewport:{width:1440,height:920}})
+page.setDefaultTimeout(9000)
+const errors=[]
+page.on('pageerror',e=>errors.push(String(e)))
+await page.goto(url+'v2/')
+const status=page.locator('#status')
+async function wait(){
+await page.waitForFunction(()=>!document.querySelector('#run').disabled)
+assert.equal(await status.innerText(),'计算完成',await page.locator('#note').innerText())
+}
+await page.waitForFunction(()=>document.querySelector('#status').textContent==='计算完成')
+console.log(kind,browser.version(),await page.locator('#headline').innerText())
+await page.screenshot({path:dir+'/'+kind+'.png',fullPage:true})
+let cases=JSON.parse(await (await page.request.get(url+'v2/examples.json')).text())
+assert.equal(new Set(Object.values(cases).map(x=>x.method)).size,36)
+assert.equal(Object.keys(cases).length,39)
+for(let name of Object.keys(cases)){
+await page.selectOption('#presets',name)
+await page.click('#run')
+await wait()
+let download=page.waitForEvent('download')
+await page.click('#export')
+let rec=JSON.parse(fs.readFileSync(await (await download).path()))
+let ref=JSON.parse(cp.execFileSync(exe,['v2','-'],{input:JSON.stringify(cases[name]),maxBuffer:32000000,windowsHide:true}))
+assert.ok(rec.ok&&ref.ok)
+assert.equal(rec.audit.result_sha256,ref.audit.result_sha256)
+console.log(name,rec.audit.result_sha256)
+if(name==='web-field'){await page.selectOption('#probe','1');await page.screenshot({path:dir+'/'+kind+'-field.png',fullPage:true})}
+}
+await page.fill('#editor','{')
+await page.click('#run')
+await page.waitForFunction(()=>document.querySelector('#status').textContent==='请求失败')
+await page.setInputFiles('#file',{name:'array.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(cases['05-array']))})
+await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('已导入'))
+await page.click('#run');await wait()
+assert.equal(await page.inputValue('#presets'),'imported');await page.setViewportSize({width:390,height:844})
+await page.screenshot({path:dir+'/'+kind+'-mobile.png',fullPage:true})
+assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+await page.selectOption('#presets','12-clarity')
+await page.click('#run');await page.click('#stop')
+await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('取消'))
+await page.selectOption('#presets','05-array');await page.click('#run');await wait()
+assert.deepEqual(errors,[])
+await page.goto(url)
+assert.equal(await page.locator('a[href="/v2/"]').count(),1)
+console.log('PASS',Object.keys(cases).length,'cases and import, invalid, cancel/recovery, legacy link')
+}finally{await browser.close()}
+}
+main().catch(e=>{console.error(e);process.exitCode=1}).finally(()=>child.stdin.end())

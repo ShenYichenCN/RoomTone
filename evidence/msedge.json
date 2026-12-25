@@ -1,0 +1,454 @@
+{
+  "channel": "msedge",
+  "errors": [],
+  "actions": {
+    "aeSolve": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　2 个有效点　·　全向极差 11.08 dB · 相邻阶次最大相对变化 135.8%（敏感性提示）",
+      "method": "solve",
+      "hash": "fad3d9dc495fe01ee3702301c02d5c78be5fb8cbc7dc8de72da0d0a14dc9d3e9",
+      "ms": 0.4385,
+      "rows": 5
+    },
+    "aeSelf_echo": {
+      "state": "完成 · 同点回声 · L2",
+      "summary": "",
+      "method": "self_echo",
+      "hash": "56c385d67aba1919e270ab4144b0a70f067883425d3bc13d6c835865c508ea93",
+      "ms": 0.1796,
+      "rows": 2
+    },
+    "aeStatistics": {
+      "state": "完成 · 混响时间 · L2",
+      "summary": "",
+      "method": "statistics",
+      "hash": "f1817095fc268f43edfc03b2d039566a17463e2f8b9dede099239903bc608641",
+      "ms": 0.1998,
+      "rows": 4
+    },
+    "aeModes": {
+      "state": "完成 · 低频模态 · L2",
+      "summary": "",
+      "method": "modes",
+      "hash": "3135c42a133b88112d803b3352bfd1fbe005a0d6bb94194955e45ec9422d029b",
+      "ms": 0.2641,
+      "rows": 72
+    },
+    "aeFem": {
+      "state": "完成 · 有限元 FEM · L2",
+      "summary": "585 个未知量 · lu · 最大边长 1.492 m",
+      "method": "fem",
+      "hash": "34b21c460cd2646e1d5726c29b795af2aa3fed680ee7285d55a3190807ac1e48",
+      "ms": 61.4268,
+      "rows": 3
+    },
+    "aeBem": {
+      "state": "完成 · 边界元 BEM · L2",
+      "summary": "704 个未知量 · lu · 最大边长 1.237 m",
+      "method": "bem",
+      "hash": "fa3425aa74821cbefa4ad10da106704941efa22dd78e699937a4cc1e43d61939",
+      "ms": 440.7669,
+      "rows": 3
+    },
+    "aeUncertainty": {
+      "state": "完成 · 误差分解 · L2",
+      "summary": "",
+      "method": "uncertainty",
+      "hash": "57208bad0ebc022380a0e8ec586dd1bfa299eba7ca21d268dda3f78a486fdca0",
+      "ms": 3.4297,
+      "rows": 7
+    },
+    "aeTune": {
+      "state": "完成 · 自动参数搜索 · L2",
+      "summary": "目标损失 42.99 → 32.87　·　17 次求解",
+      "method": "tune",
+      "hash": "f90992ea073cd48816270441ab038dd7115a210d8c6d10ed58c26c5215105589",
+      "ms": 0.6867000000000001,
+      "rows": 2
+    },
+    "mxRun": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　2 个有效点　·　全向极差 11.08 dB · 相邻阶次最大相对变化 135.8%（敏感性提示）",
+      "method": "solve",
+      "hash": "8a328e66a845ea0f4e1f8ff4fd26643c21bfa5998c67dc2f207472ae7d68a316",
+      "ms": 0.3952,
+      "rows": 7
+    },
+    "gain": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　2 个有效点　·　全向极差 11.08 dB · 相邻阶次最大相对变化 135.8%（敏感性提示）",
+      "method": "solve",
+      "hash": "8b23282e4af858158b39f413aab2a9f786409e79bc2af0abf04f08b42e81a377",
+      "ms": 0.4188,
+      "rows": 7
+    },
+    "dante": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　2 个有效点　·　全向极差 11.08 dB · 相邻阶次最大相对变化 135.8%（敏感性提示）",
+      "method": "solve",
+      "hash": "8b23282e4af858158b39f413aab2a9f786409e79bc2af0abf04f08b42e81a377",
+      "ms": 0.3556,
+      "rows": 7
+    },
+    "aeVolume": {
+      "state": "完成 · 三维声场 · L2",
+      "summary": "4,913 个采样 · 遮罩 11 · 网格 17 × 17 × 17 · 最大间距 0.6062 m，最短波长约 0.0858 m。高频存在空间混叠风险，建议局部细化。",
+      "method": "field",
+      "hash": "6fcd7d36d9883f22987d63e28615814b170fe4faa6cad29860d6afd1b84a20dc",
+      "ms": 19.1372,
+      "rows": 0
+    },
+    "aeLocal": {
+      "state": "完成 · 三维声场 · L2",
+      "summary": "4,913 个采样 · 遮罩 0 · 网格 17 × 17 × 17 · 最大间距 0.0813 m，最短波长约 0.0858 m。高频存在空间混叠风险，建议局部细化。",
+      "method": "field",
+      "hash": "c12dd976334ff5f89aa615a233259e45b3d1691360d070fbe2d047b03229980c",
+      "ms": 19.1214,
+      "rows": 0
+    },
+    "aeAdaptive": {
+      "state": "完成 · 三维声场 · L2",
+      "summary": "1,241 个采样 · 遮罩 5 · 未解决细分 512 · 最大局部变化 27.85 dB",
+      "method": "field",
+      "hash": "117810500e381db79bf7e4a7a6752ba2be6e1087e082a37efff95bdfd6db5fd9",
+      "ms": 11.693800000000001,
+      "rows": 0
+    },
+    "ultra": {
+      "state": "完成 · 三维声场 · L2",
+      "summary": "68,921 个采样 · 遮罩 351 · 网格 41 × 41 × 41 · 最大间距 0.2425 m，最短波长约 0.0858 m。高频存在空间混叠风险，建议局部细化。",
+      "method": "field",
+      "hash": "ec25da7b0440acff51272fa36fcad64416f19c3f1daa5246c6ada8371cab8b89",
+      "ms": 264.4212,
+      "rows": 0
+    },
+    "venueCheck0": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　16192.00 m³",
+      "method": "validate",
+      "hash": "578754986a2c0c947d4d9849fab1400ee2be1db9aa4486707e0e9bcf1cff3b4b",
+      "ms": 0.2238,
+      "rows": 7
+    },
+    "venueSolve0": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　12 个有效点　·　全向极差 11.04 dB · 相邻阶次最大相对变化 934.6%（敏感性提示）",
+      "method": "solve",
+      "hash": "bce052dca5e64efc1cf331f3e7bbf8f5cd4337fe998099813f1d48a2654e9c5e",
+      "ms": 0.8437,
+      "rows": 25
+    },
+    "venueCheck1": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　15736.05 m³",
+      "method": "validate",
+      "hash": "add875309a531cea5a8ff2436978c90f6766f96812f775bccf0e170c74942794",
+      "ms": 0.2205,
+      "rows": 8
+    },
+    "venueSolve1": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　12 个有效点　·　全向极差 11.64 dB · 相邻阶次最大相对变化 531.5%（敏感性提示）",
+      "method": "solve",
+      "hash": "ade523c2b5ea812c71b812cd4ab3e01ff2649903f599c3dcabb8c2eef148aaf9",
+      "ms": 0.7318,
+      "rows": 25
+    },
+    "venueField1": {
+      "state": "完成 · 三维声场 · L2",
+      "summary": "2,601 个采样 · 遮罩 544 · 网格 17 × 17 × 9 · 最大间距 3.1688 m，最短波长约 0.0858 m。高频存在空间混叠风险，建议局部细化。",
+      "method": "field",
+      "hash": "7e15440fb42958c7993f1faf5f3095fcdda5fbb3a2f95e847e5c9c65d7661723",
+      "ms": 17.9427,
+      "rows": 0
+    },
+    "venueCheck2": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　29792.00 m³",
+      "method": "validate",
+      "hash": "1b0ac71f09e5c2d26a84f146ff2917df8cc2941378029f01ad0f8af19d4a37a2",
+      "ms": 0.1924,
+      "rows": 7
+    },
+    "venueSolve2": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　12 个有效点　·　全向极差 6.04 dB · 相邻阶次最大相对变化 372.8%（敏感性提示）",
+      "method": "solve",
+      "hash": "8c86f6d4b43a2ef6d9e075b68ff9bb1b6189ed09ece5d30040043fee1531161b",
+      "ms": 1.2759,
+      "rows": 25
+    },
+    "venueCheck3": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　22680.00 m³",
+      "method": "validate",
+      "hash": "a03373dfe7010279dc627947d799b80b2028599a8e7abd81fd44dbce8d77079f",
+      "ms": 0.3821,
+      "rows": 7
+    },
+    "venueSolve3": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　12 个有效点　·　全向极差 8.88 dB · 相邻阶次最大相对变化 1658.2%（敏感性提示）",
+      "method": "solve",
+      "hash": "a2c753cf0496384432772686c75f3b0f36b113006e316c5615ba79f31f272f90",
+      "ms": 3.2046,
+      "rows": 25
+    },
+    "venueCheck4": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　31104.00 m³",
+      "method": "validate",
+      "hash": "ff3c617547449f7bdc5f914617c96f8005e534138290ade59c572cbc4927c8d0",
+      "ms": 0.1926,
+      "rows": 8
+    },
+    "venueSolve4": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　12 个有效点　·　全向极差 6.13 dB · 相邻阶次最大相对变化 513.8%（敏感性提示）",
+      "method": "solve",
+      "hash": "28e7c442a6ff01e8820c3de98955a8a111677bf22d98ae4f999d81915ee2e279",
+      "ms": 0.9768000000000001,
+      "rows": 25
+    },
+    "venueCheck5": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　开放边界",
+      "method": "validate",
+      "hash": "71bf4460f3d723703bb565e2b47a5b88b148a0aad164b3d9603745677f407490",
+      "ms": 0.1536,
+      "rows": 3
+    },
+    "venueSolve5": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　12 个有效点　·　全向极差 6.66 dB · 相邻阶次最大相对变化 299.5%（敏感性提示）",
+      "method": "solve",
+      "hash": "759c50789030319ae88f3688a9975e0d624a776e2b9598d3cee6d23f8fbf548b",
+      "ms": 0.6912,
+      "rows": 25
+    },
+    "venueField5": {
+      "state": "完成 · 三维声场 · L2",
+      "summary": "2,601 个采样 · 遮罩 0 · 网格 17 × 17 × 9 · 最大间距 5.2312 m，最短波长约 0.0858 m。高频存在空间混叠风险，建议局部细化。",
+      "method": "field",
+      "hash": "d9380f14c57208422e0c0f564c1d6f256f6ac8e892939c7afa8e2b690e9a7f47",
+      "ms": 18.465100000000003,
+      "rows": 0
+    },
+    "obj": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　144.00 m³",
+      "method": "validate",
+      "hash": "ab01881956cb94b2ad4162b5371627000c5de732fcf382f535015a6f2704242a",
+      "ms": 0.17450000000000002,
+      "rows": 7
+    },
+    "solve obj": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　1 个有效点　·　全向极差 0.00 dB · 相邻阶次最大相对变化 219.4%（敏感性提示）",
+      "method": "solve",
+      "hash": "f90802e8056e719c57c479bc0ba33c39ad7ed74e202ad719540bfb26cb08ab9e",
+      "ms": 0.2117,
+      "rows": 3
+    },
+    "dxf": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　144.00 m³",
+      "method": "validate",
+      "hash": "ab01881956cb94b2ad4162b5371627000c5de732fcf382f535015a6f2704242a",
+      "ms": 0.145,
+      "rows": 7
+    },
+    "solve dxf": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　1 个有效点　·　全向极差 0.00 dB · 相邻阶次最大相对变化 219.4%（敏感性提示）",
+      "method": "solve",
+      "hash": "f90802e8056e719c57c479bc0ba33c39ad7ed74e202ad719540bfb26cb08ab9e",
+      "ms": 0.1852,
+      "rows": 3
+    },
+    "gbxml": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　144.00 m³",
+      "method": "validate",
+      "hash": "78b18805d96722e64e575fc8d93db45c2a34d6e5b6235863953f2b1c1e89e2d9",
+      "ms": 0.18780000000000002,
+      "rows": 7
+    },
+    "solve gbxml": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　1 个有效点　·　全向极差 0.00 dB · 相邻阶次最大相对变化 219.4%（敏感性提示）",
+      "method": "solve",
+      "hash": "dca2abc97ae94af65fdbf895ef16f6602272b5253c48e42628e5a4dc8babc0dd",
+      "ms": 0.1891,
+      "rows": 3
+    },
+    "photo": {
+      "state": "完成 · 场景验证 · L2",
+      "summary": "几何校验通过　·　144.00 m³",
+      "method": "validate",
+      "hash": "49616832a85c886cd20c403142a06fe210557265dbdd02c18fe0480f187975c9",
+      "ms": 0.1613,
+      "rows": 7
+    },
+    "photoSolve": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　1 个有效点　·　全向极差 0.00 dB · 相邻阶次最大相对变化 219.4%（敏感性提示）",
+      "method": "solve",
+      "hash": "79184fdaab64373e5afcfc7696c9ed5db517914c29a31d4c2c1b46d8734be34b",
+      "ms": 0.2293,
+      "rows": 3
+    },
+    "faRender": {
+      "state": "完成 · 动态空间音频 · L2",
+      "summary": "67200 帧 · 48000 Hz · 峰值 0.1096 · 多普勒比 1.00000 – 1.00000",
+      "method": "flythrough",
+      "hash": "a8a14cee7d16f3d6cc8c144ce39a0cb3be9685bf7d92cffd12a2a3933a31bc39",
+      "ms": 46.830999999999996,
+      "rows": 0
+    },
+    "hrir": {
+      "state": "完成 · 动态空间音频 · L2",
+      "summary": "67200 帧 · 48000 Hz · 峰值 0.1436 · 多普勒比 0.99898 – 1.00102",
+      "method": "flythrough",
+      "hash": "21edc7d4707e1e14363daac8379300617b93075c4af97c39a1049faa4fddaefd",
+      "ms": 47.1857,
+      "rows": 0
+    },
+    "aeCustom": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　2 个有效点　·　全向极差 11.08 dB · 相邻阶次最大相对变化 135.8%（敏感性提示）",
+      "method": "solve",
+      "hash": "fad3d9dc495fe01ee3702301c02d5c78be5fb8cbc7dc8de72da0d0a14dc9d3e9",
+      "ms": 0.6174000000000001,
+      "rows": 5
+    },
+    "cross": {
+      "state": "完成 · 阵列频率响应 · L2",
+      "summary": "1000 Hz　4 个有效点　·　全向极差 2.38 dB · 相邻阶次最大相对变化 536.0%（敏感性提示）",
+      "method": "solve",
+      "hash": "def5809cc6af7d08259f14ec4c57030dc6d2f199677ceed83815c7af4140d7c4",
+      "ms": 1.0154999999999998,
+      "rows": 13
+    }
+  },
+  "checks": [
+    "aeSolve completed",
+    "aeSelf_echo completed",
+    "aeStatistics completed",
+    "aeModes completed",
+    "aeFem completed",
+    "aeBem completed",
+    "aeUncertainty completed",
+    "aeTune completed",
+    "mxRun completed",
+    "mic volts",
+    "gain completed",
+    "linear gain to SPL",
+    "sample SDP",
+    "clock loss",
+    "template round trip",
+    "invalid template rollback",
+    "dante completed",
+    "aeVolume completed",
+    "masked regular samples",
+    "slice click and solve agree",
+    "energy sum matches engine A",
+    "energy sum matches engine C",
+    "energy sum matches engine Z",
+    "visible vox",
+    "visible iso",
+    "iso pressure squared and mask exclusion",
+    "aeLocal completed",
+    "aeAdaptive completed",
+    "ultra completed",
+    "41 cubed",
+    "venueCheck0 completed",
+    "venueSolve0 completed",
+    "venueCheck1 completed",
+    "venueSolve1 completed",
+    "venueField1 completed",
+    "same probe scene 1",
+    "venueCheck2 completed",
+    "venueSolve2 completed",
+    "venueCheck3 completed",
+    "venueSolve3 completed",
+    "venueCheck4 completed",
+    "venueSolve4 completed",
+    "venueCheck5 completed",
+    "venueSolve5 completed",
+    "venueField5 completed",
+    "same probe scene 5",
+    "import obj",
+    "obj completed",
+    "volume obj",
+    "solve obj completed",
+    "OBJ round trip",
+    "import dxf",
+    "dxf completed",
+    "volume dxf",
+    "solve dxf completed",
+    "import gbxml",
+    "gbxml completed",
+    "volume gbxml",
+    "solve gbxml completed",
+    "topology, units, axes and invalid data",
+    "photo completed",
+    "manual draft review",
+    "photoSolve completed",
+    "rectangular project round trip",
+    "faRender completed",
+    "faFOA WAV",
+    "faOct WAV",
+    "faBRIR WAV",
+    "faStereo WAV",
+    "octahedron pressure and vector",
+    "silent live A/B audio clock",
+    "hrir completed",
+    "external HRIR",
+    "aeCustom completed",
+    "narrow reflow",
+    "cross completed",
+    "linked crossover",
+    "coherent sum and polarity null"
+  ],
+  "browser": "159.0.4402.78",
+  "probe": [
+    [
+      0.15,
+      6.85,
+      1.75
+    ],
+    [
+      [
+        0.15,
+        6.85,
+        1.75
+      ],
+      [
+        4.142492970800728e-12,
+        2.9931733195988125e-12,
+        9.20198479317434e-12
+      ]
+    ],
+    [
+      -19.84798211169611,
+      -21.259281259525142,
+      -16.381784800959824
+    ],
+    "0.150 / 6.850 / 1.750 m　125 Hz　-19.85 dB　/　1000 Hz　-21.26 dB　/　4000 Hz　-16.38 dB"
+  ],
+  "geometry": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "coherence": [
+    2,
+    0
+  ],
+  "memory": 77173622
+}

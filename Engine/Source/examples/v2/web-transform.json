@@ -1,0 +1,16 @@
+{
+  "schema": "roomtone.compute/2.0",
+  "method": "transform",
+  "input": {
+    "kind": "convolve",
+    "signal": [
+      1,
+      2,
+      3
+    ],
+    "kernel": [
+      1,
+      -1
+    ]
+  }
+}

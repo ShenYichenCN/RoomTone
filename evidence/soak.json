@@ -1,0 +1,443 @@
+{
+  "ok": true,
+  "gate": "identical result hashes, recovery after rejected requests, private bytes net growth after warmup below 16 MiB",
+  "private_growth": 454656,
+  "final": {
+    "elapsed_s": 1200.0261676000082,
+    "calls": 28406,
+    "recoveries": 711,
+    "peak_working_set": 14536704,
+    "working_set": 14524416,
+    "private_bytes": 8998912,
+    "mean_wall_ms": 1.9287619174445902,
+    "max_wall_ms": 13.622500002384186
+  },
+  "closed_normally": true,
+  "binary": "59963339acb80addea73b94a611cd561dcd6ca11753e4c6b66fc54218e22ea5f",
+  "reference": {
+    "01-validate": "b9a43345deea55ea6a692eac16d88d542cceed3af4d9c4d0097274c86ae6ba7c",
+    "02-environment": "2458cb27529806bd34dd95304c218fd0c8775bd50d28c445794a389147bff5e2",
+    "03-assembly": "d4ff099414134e665b1a5a361a6f58e9381e9e841efc117e738cb01fa82dd0c0",
+    "04-validate-hull": "bea68cfdc4f3537d7443a6d3d6fdd02b9f37f405012e944a7dc1637bf14d4e3d",
+    "05-array": "cc865268aa76301d84d0c6f033c67c22dfdb1876e6437f3c9376758a26188fc8",
+    "06-design": "6b2f5b0cb34eac9d32c9bf2c80d59bcf414d69858b1c647f3f07cbaa9ab3e4c2",
+    "07-rir": "2a1d56e55451b27639e069e68e5dc925a671668cbedb78164a7b2c97ac56364f",
+    "08-motion": "3780bcb6923b0cfc0719f9bc0fd9b525180e49e0afda25ed1fa73fd805d4435a",
+    "09-design": "2b0f1b9131ba136a7c3aefb87157bbca4caef1b168ec0be5a8daa480dde3647d",
+    "10-sensitivity": "c8cd446b86a206da7f37dbf9bba97c2f914c137fabcbe0830590f58abae11b34",
+    "review_geometry": "904f4342221fd78f2c198bd2150dfc34878b7fd3fb749214afa5c11ece49a5ea",
+    "400_receiver_grid": "0936a2d4afa7afb138851a58a0863e0bcda590c37cb6ba50400fe2b1dddcf575"
+  },
+  "series": [
+    {
+      "elapsed_s": 0.0005058999522589147,
+      "calls": 1,
+      "recoveries": 1,
+      "peak_working_set": 11087872,
+      "working_set": 10764288,
+      "private_bytes": 5160960,
+      "mean_wall_ms": 0.20589999621734023,
+      "max_wall_ms": 0.20589999621734023
+    },
+    {
+      "elapsed_s": 30.033433999982662,
+      "calls": 711,
+      "recoveries": 18,
+      "peak_working_set": 13963264,
+      "working_set": 12517376,
+      "private_bytes": 7626752,
+      "mean_wall_ms": 1.9793014067494061,
+      "max_wall_ms": 12.834499997552484
+    },
+    {
+      "elapsed_s": 60.05856189999031,
+      "calls": 1421,
+      "recoveries": 36,
+      "peak_working_set": 14016512,
+      "working_set": 13881344,
+      "private_bytes": 8544256,
+      "mean_wall_ms": 1.9768691553675215,
+      "max_wall_ms": 12.991400028113276
+    },
+    {
+      "elapsed_s": 90.08530479995534,
+      "calls": 2131,
+      "recoveries": 54,
+      "peak_working_set": 14163968,
+      "working_set": 12464128,
+      "private_bytes": 7118848,
+      "mean_wall_ms": 1.9634873248000537,
+      "max_wall_ms": 13.513300043996423
+    },
+    {
+      "elapsed_s": 120.1018069999991,
+      "calls": 2842,
+      "recoveries": 72,
+      "peak_working_set": 14163968,
+      "working_set": 13811712,
+      "private_bytes": 8683520,
+      "mean_wall_ms": 1.8931075944676576,
+      "max_wall_ms": 12.403199973050505
+    },
+    {
+      "elapsed_s": 150.11030259996187,
+      "calls": 3552,
+      "recoveries": 89,
+      "peak_working_set": 14163968,
+      "working_set": 14123008,
+      "private_bytes": 8683520,
+      "mean_wall_ms": 1.9352328170805801,
+      "max_wall_ms": 11.822999978903681
+    },
+    {
+      "elapsed_s": 180.13913440000033,
+      "calls": 4263,
+      "recoveries": 107,
+      "peak_working_set": 14163968,
+      "working_set": 12021760,
+      "private_bytes": 6557696,
+      "mean_wall_ms": 1.9087393804317085,
+      "max_wall_ms": 13.40840000193566
+    },
+    {
+      "elapsed_s": 210.16243339999346,
+      "calls": 4974,
+      "recoveries": 125,
+      "peak_working_set": 14163968,
+      "working_set": 13824000,
+      "private_bytes": 8683520,
+      "mean_wall_ms": 1.9023063287738862,
+      "max_wall_ms": 11.972100008279085
+    },
+    {
+      "elapsed_s": 240.1776898999815,
+      "calls": 5684,
+      "recoveries": 143,
+      "peak_working_set": 14163968,
+      "working_set": 13975552,
+      "private_bytes": 8683520,
+      "mean_wall_ms": 1.9333900001660829,
+      "max_wall_ms": 17.187600024044514
+    },
+    {
+      "elapsed_s": 270.2227884999593,
+      "calls": 6396,
+      "recoveries": 160,
+      "peak_working_set": 14217216,
+      "working_set": 14028800,
+      "private_bytes": 8757248,
+      "mean_wall_ms": 1.8935242981396176,
+      "max_wall_ms": 13.384499994572252
+    },
+    {
+      "elapsed_s": 300.2608581999666,
+      "calls": 7108,
+      "recoveries": 178,
+      "peak_working_set": 14278656,
+      "working_set": 14278656,
+      "private_bytes": 8790016,
+      "mean_wall_ms": 1.86469958028416,
+      "max_wall_ms": 11.95660000666976
+    },
+    {
+      "elapsed_s": 330.30028999998467,
+      "calls": 7820,
+      "recoveries": 196,
+      "peak_working_set": 14303232,
+      "working_set": 14135296,
+      "private_bytes": 8806400,
+      "mean_wall_ms": 1.8743018255427772,
+      "max_wall_ms": 11.41720003215596
+    },
+    {
+      "elapsed_s": 360.3319510999718,
+      "calls": 8532,
+      "recoveries": 214,
+      "peak_working_set": 14303232,
+      "working_set": 14163968,
+      "private_bytes": 8675328,
+      "mean_wall_ms": 1.871277949412411,
+      "max_wall_ms": 11.7595000192523
+    },
+    {
+      "elapsed_s": 390.3618338999804,
+      "calls": 9244,
+      "recoveries": 232,
+      "peak_working_set": 14303232,
+      "working_set": 13873152,
+      "private_bytes": 8736768,
+      "mean_wall_ms": 1.8675433969834108,
+      "max_wall_ms": 13.808400020934641
+    },
+    {
+      "elapsed_s": 420.397893699992,
+      "calls": 9956,
+      "recoveries": 249,
+      "peak_working_set": 14303232,
+      "working_set": 14159872,
+      "private_bytes": 8704000,
+      "mean_wall_ms": 1.8655036512652432,
+      "max_wall_ms": 11.75050000892952
+    },
+    {
+      "elapsed_s": 450.4382398999878,
+      "calls": 10668,
+      "recoveries": 267,
+      "peak_working_set": 14303232,
+      "working_set": 14225408,
+      "private_bytes": 8704000,
+      "mean_wall_ms": 1.8820877816773993,
+      "max_wall_ms": 12.668900017160922
+    },
+    {
+      "elapsed_s": 480.4492476999876,
+      "calls": 11379,
+      "recoveries": 285,
+      "peak_working_set": 14303232,
+      "working_set": 14024704,
+      "private_bytes": 8704000,
+      "mean_wall_ms": 1.889024471632256,
+      "max_wall_ms": 12.989400012884289
+    },
+    {
+      "elapsed_s": 510.48235419997945,
+      "calls": 12090,
+      "recoveries": 303,
+      "peak_working_set": 14303232,
+      "working_set": 14082048,
+      "private_bytes": 8568832,
+      "mean_wall_ms": 1.9183139234542868,
+      "max_wall_ms": 12.838500028010458
+    },
+    {
+      "elapsed_s": 540.5021271999576,
+      "calls": 12800,
+      "recoveries": 320,
+      "peak_working_set": 14303232,
+      "working_set": 14221312,
+      "private_bytes": 8704000,
+      "mean_wall_ms": 1.9580754945808891,
+      "max_wall_ms": 12.65589997638017
+    },
+    {
+      "elapsed_s": 570.5370332999737,
+      "calls": 13509,
+      "recoveries": 338,
+      "peak_working_set": 14303232,
+      "working_set": 12484608,
+      "private_bytes": 7110656,
+      "mean_wall_ms": 2.045439493025381,
+      "max_wall_ms": 13.331099995411932
+    },
+    {
+      "elapsed_s": 600.5603451000061,
+      "calls": 14219,
+      "recoveries": 356,
+      "peak_working_set": 14303232,
+      "working_set": 14200832,
+      "private_bytes": 8757248,
+      "mean_wall_ms": 1.9643632397481936,
+      "max_wall_ms": 12.957900005858392
+    },
+    {
+      "elapsed_s": 630.5739724999876,
+      "calls": 14930,
+      "recoveries": 374,
+      "peak_working_set": 14409728,
+      "working_set": 14393344,
+      "private_bytes": 8896512,
+      "mean_wall_ms": 1.8955548517386338,
+      "max_wall_ms": 12.428799993358552
+    },
+    {
+      "elapsed_s": 660.5869194999686,
+      "calls": 15641,
+      "recoveries": 392,
+      "peak_working_set": 14409728,
+      "working_set": 14401536,
+      "private_bytes": 8896512,
+      "mean_wall_ms": 1.8989547116009966,
+      "max_wall_ms": 14.06489999499172
+    },
+    {
+      "elapsed_s": 690.6170219999622,
+      "calls": 16352,
+      "recoveries": 409,
+      "peak_working_set": 14409728,
+      "working_set": 14385152,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.9262122383613647,
+      "max_wall_ms": 13.399799994658679
+    },
+    {
+      "elapsed_s": 720.6173594999709,
+      "calls": 17063,
+      "recoveries": 427,
+      "peak_working_set": 14409728,
+      "working_set": 14155776,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.8850417724848527,
+      "max_wall_ms": 11.548099981155246
+    },
+    {
+      "elapsed_s": 750.6455976999714,
+      "calls": 17774,
+      "recoveries": 445,
+      "peak_working_set": 14409728,
+      "working_set": 14159872,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.9137741203397596,
+      "max_wall_ms": 12.560700008179992
+    },
+    {
+      "elapsed_s": 780.682713999995,
+      "calls": 18485,
+      "recoveries": 463,
+      "peak_working_set": 14409728,
+      "working_set": 14192640,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.9344936711805363,
+      "max_wall_ms": 13.213300029747188
+    },
+    {
+      "elapsed_s": 810.6829170999699,
+      "calls": 19195,
+      "recoveries": 480,
+      "peak_working_set": 14409728,
+      "working_set": 14356480,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.9377192940635108,
+      "max_wall_ms": 14.849600032903254
+    },
+    {
+      "elapsed_s": 840.7096441999893,
+      "calls": 19906,
+      "recoveries": 498,
+      "peak_working_set": 14409728,
+      "working_set": 14376960,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.9091039374680292,
+      "max_wall_ms": 12.49280001502484
+    },
+    {
+      "elapsed_s": 870.7580569999991,
+      "calls": 20616,
+      "recoveries": 516,
+      "peak_working_set": 14409728,
+      "working_set": 14016512,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 2.0073147895614762,
+      "max_wall_ms": 13.918699987698346
+    },
+    {
+      "elapsed_s": 900.7625571999815,
+      "calls": 21326,
+      "recoveries": 534,
+      "peak_working_set": 14409728,
+      "working_set": 14090240,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.9343897187098547,
+      "max_wall_ms": 13.419599970802665
+    },
+    {
+      "elapsed_s": 930.7679731999524,
+      "calls": 22035,
+      "recoveries": 551,
+      "peak_working_set": 14409728,
+      "working_set": 14381056,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 2.0015280676857214,
+      "max_wall_ms": 13.39209999423474
+    },
+    {
+      "elapsed_s": 960.7868055999861,
+      "calls": 22745,
+      "recoveries": 569,
+      "peak_working_set": 14409728,
+      "working_set": 14073856,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.959218449798793,
+      "max_wall_ms": 14.597199973650277
+    },
+    {
+      "elapsed_s": 990.7964746999787,
+      "calls": 23456,
+      "recoveries": 587,
+      "peak_working_set": 14409728,
+      "working_set": 14336000,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.8838985931814638,
+      "max_wall_ms": 13.228499970864505
+    },
+    {
+      "elapsed_s": 1020.8143284999533,
+      "calls": 24167,
+      "recoveries": 605,
+      "peak_working_set": 14409728,
+      "working_set": 14368768,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.9047599156981834,
+      "max_wall_ms": 13.7760000070557
+    },
+    {
+      "elapsed_s": 1050.8496726999874,
+      "calls": 24877,
+      "recoveries": 622,
+      "peak_working_set": 14409728,
+      "working_set": 14381056,
+      "private_bytes": 8863744,
+      "mean_wall_ms": 1.9994785905894363,
+      "max_wall_ms": 13.70630000019446
+    },
+    {
+      "elapsed_s": 1080.860389999987,
+      "calls": 25588,
+      "recoveries": 640,
+      "peak_working_set": 14524416,
+      "working_set": 14516224,
+      "private_bytes": 8998912,
+      "mean_wall_ms": 1.881911533045728,
+      "max_wall_ms": 11.238900013267994
+    },
+    {
+      "elapsed_s": 1110.888002199994,
+      "calls": 26297,
+      "recoveries": 658,
+      "peak_working_set": 14532608,
+      "working_set": 14520320,
+      "private_bytes": 8998912,
+      "mean_wall_ms": 2.033318476836829,
+      "max_wall_ms": 13.71069997549057
+    },
+    {
+      "elapsed_s": 1140.9240361999837,
+      "calls": 27006,
+      "recoveries": 676,
+      "peak_working_set": 14536704,
+      "working_set": 14491648,
+      "private_bytes": 8998912,
+      "mean_wall_ms": 2.0434603665473285,
+      "max_wall_ms": 14.41010000417009
+    },
+    {
+      "elapsed_s": 1170.9567915999796,
+      "calls": 27718,
+      "recoveries": 693,
+      "peak_working_set": 14536704,
+      "working_set": 14520320,
+      "private_bytes": 8998912,
+      "mean_wall_ms": 1.8654200850117408,
+      "max_wall_ms": 11.193999962415546
+    },
+    {
+      "elapsed_s": 1200.0261676000082,
+      "calls": 28406,
+      "recoveries": 711,
+      "peak_working_set": 14536704,
+      "working_set": 14524416,
+      "private_bytes": 8998912,
+      "mean_wall_ms": 1.9287619174445902,
+      "max_wall_ms": 13.622500002384186
+    }
+  ]
+}

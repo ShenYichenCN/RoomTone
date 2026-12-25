@@ -1,0 +1,36 @@
+{
+  "actions": [
+    {
+      "id": "mxRun",
+      "hash": "8a328e66a845ea0f4e1f8ff4fd26643c21bfa5998c67dc2f207472ae7d68a316",
+      "method": "solve"
+    },
+    {
+      "id": "exCheck",
+      "hash": "add875309a531cea5a8ff2436978c90f6766f96812f775bccf0e170c74942794",
+      "method": "validate"
+    },
+    {
+      "id": "exSolve",
+      "hash": "ade523c2b5ea812c71b812cd4ab3e01ff2649903f599c3dcabb8c2eef148aaf9",
+      "method": "solve"
+    },
+    {
+      "id": "faRender",
+      "hash": "a8a14cee7d16f3d6cc8c144ce39a0cb3be9685bf7d92cffd12a2a3933a31bc39",
+      "method": "flythrough"
+    },
+    {
+      "id": "aeVolume",
+      "hash": "6fcd7d36d9883f22987d63e28615814b170fe4faa6cad29860d6afd1b84a20dc",
+      "method": "field"
+    }
+  ],
+  "errors": [],
+  "grid": 6561,
+  "mic": 2.687405004738782e-08,
+  "seats": 12,
+  "audio": true,
+  "samples": 4913,
+  "voxels": 4477
+}

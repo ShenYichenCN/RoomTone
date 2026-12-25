@@ -1,0 +1,1127 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical": 18,
+  "engine_sha256": "59963339acb80addea73b94a611cd561dcd6ca11753e4c6b66fc54218e22ea5f",
+  "results": [
+    {
+      "n": 0,
+      "points": 1,
+      "workers": 1,
+      "kernel": 0.0176,
+      "service": 0.0569,
+      "encode": 0.0196,
+      "queue": 0.0754,
+      "bytes": 3852,
+      "wall": 45.3896,
+      "cacheWall": 29.8462,
+      "CPU_ms_7": 0.0,
+      "cpu_pct_1core": 0.0,
+      "rss_end_MiB": 5.53,
+      "peak_MiB": 5.58,
+      "trials": [
+        {
+          "wall_ms": 30.081999957561493,
+          "solver_ms": 0.0176,
+          "queue_ms": 0.09380000000000001,
+          "encode_ms": 0.022,
+          "bytes": 3852,
+          "service_ms": 0.0522,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 45.856100022792816,
+          "solver_ms": 0.0157,
+          "queue_ms": 0.07540000000000001,
+          "encode_ms": 0.0224,
+          "bytes": 3852,
+          "service_ms": 0.0606,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 46.577300012111664,
+          "solver_ms": 0.0158,
+          "queue_ms": 0.08670000000000001,
+          "encode_ms": 0.022099999999999998,
+          "bytes": 3852,
+          "service_ms": 0.0528,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 46.23839998245239,
+          "solver_ms": 0.0264,
+          "queue_ms": 0.0979,
+          "encode_ms": 0.017,
+          "bytes": 3852,
+          "service_ms": 0.0583,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 31.206900000572205,
+          "solver_ms": 0.0209,
+          "queue_ms": 0.06470000000000001,
+          "encode_ms": 0.018600000000000002,
+          "bytes": 3852,
+          "service_ms": 0.059500000000000004,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 1.9142000079154968,
+          "solver_ms": 0.0229,
+          "queue_ms": 0.058,
+          "encode_ms": 0.0196,
+          "bytes": 3852,
+          "service_ms": 0.0569,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 45.38960003852844,
+          "solver_ms": 0.012,
+          "queue_ms": 0.06609999999999999,
+          "encode_ms": 0.0168,
+          "bytes": 3851,
+          "service_ms": 0.0432,
+          "cache": false,
+          "workers": 1
+        }
+      ],
+      "cached": [
+        {
+          "wall_ms": 16.17050004005432,
+          "solver_ms": 0.012,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 3851,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 1.2337999939918518,
+          "solver_ms": 0.012,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 3851,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 29.846199989318848,
+          "solver_ms": 0.012,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 3851,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 30.502299964427948,
+          "solver_ms": 0.012,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 3851,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 31.356700003147125,
+          "solver_ms": 0.012,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 3851,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "points": 122,
+      "workers": 1,
+      "kernel": 0.1083,
+      "service": 0.1812,
+      "encode": 0.0592,
+      "queue": 0.0795,
+      "bytes": 28898,
+      "wall": 45.7673,
+      "cacheWall": 31.0377,
+      "CPU_ms_7": 0.0,
+      "cpu_pct_1core": 0.0,
+      "rss_end_MiB": 5.82,
+      "peak_MiB": 5.84,
+      "trials": [
+        {
+          "wall_ms": 46.3115000128746,
+          "solver_ms": 0.14109999999999998,
+          "queue_ms": 0.0795,
+          "encode_ms": 0.0592,
+          "bytes": 28898,
+          "service_ms": 0.21589999999999998,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 45.76729995012283,
+          "solver_ms": 0.11689999999999999,
+          "queue_ms": 0.0818,
+          "encode_ms": 0.0648,
+          "bytes": 28898,
+          "service_ms": 0.19790000000000002,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 47.2639000415802,
+          "solver_ms": 0.1055,
+          "queue_ms": 0.0761,
+          "encode_ms": 0.041699999999999994,
+          "bytes": 28885,
+          "service_ms": 0.1604,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 31.883599996566772,
+          "solver_ms": 0.10830000000000001,
+          "queue_ms": 0.0878,
+          "encode_ms": 0.0592,
+          "bytes": 28898,
+          "service_ms": 0.1812,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 30.51040005683899,
+          "solver_ms": 0.1039,
+          "queue_ms": 0.0931,
+          "encode_ms": 0.056499999999999995,
+          "bytes": 28885,
+          "service_ms": 0.1756,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 14.544600009918213,
+          "solver_ms": 0.1204,
+          "queue_ms": 0.0633,
+          "encode_ms": 0.0577,
+          "bytes": 28885,
+          "service_ms": 0.1933,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 47.412599980831146,
+          "solver_ms": 0.10490000000000001,
+          "queue_ms": 0.0779,
+          "encode_ms": 0.0594,
+          "bytes": 28898,
+          "service_ms": 0.1776,
+          "cache": false,
+          "workers": 1
+        }
+      ],
+      "cached": [
+        {
+          "wall_ms": 31.03769999742508,
+          "solver_ms": 0.10490000000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 28898,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 31.379700005054474,
+          "solver_ms": 0.10490000000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 28898,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 16.12579995393753,
+          "solver_ms": 0.10490000000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 28898,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 30.241999983787537,
+          "solver_ms": 0.10490000000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 28898,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 31.194700002670288,
+          "solver_ms": 0.10490000000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 28898,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "points": 1682,
+      "workers": 1,
+      "kernel": 0.9574,
+      "service": 1.5252,
+      "encode": 0.5657,
+      "queue": 0.0781,
+      "bytes": 485117,
+      "wall": 46.2504,
+      "cacheWall": 30.4238,
+      "CPU_ms_7": 31.25,
+      "cpu_pct_1core": 10.5,
+      "rss_end_MiB": 10.32,
+      "peak_MiB": 10.37,
+      "trials": [
+        {
+          "wall_ms": 46.33640003204346,
+          "solver_ms": 0.9729,
+          "queue_ms": 0.0751,
+          "encode_ms": 0.6037,
+          "bytes": 485117,
+          "service_ms": 1.5899,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 46.183899998664856,
+          "solver_ms": 1.0215999999999998,
+          "queue_ms": 0.0825,
+          "encode_ms": 0.5975,
+          "bytes": 485141,
+          "service_ms": 1.6355,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 46.44269996881485,
+          "solver_ms": 0.9304,
+          "queue_ms": 0.0906,
+          "encode_ms": 0.4869,
+          "bytes": 485117,
+          "service_ms": 1.432,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 46.25040000677109,
+          "solver_ms": 0.9322,
+          "queue_ms": 0.0653,
+          "encode_ms": 0.5657,
+          "bytes": 485117,
+          "service_ms": 1.5118,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 31.461899995803833,
+          "solver_ms": 1.0112,
+          "queue_ms": 0.0781,
+          "encode_ms": 0.5823,
+          "bytes": 485117,
+          "service_ms": 1.6073000000000002,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 32.018899977207184,
+          "solver_ms": 0.9416,
+          "queue_ms": 0.0795,
+          "encode_ms": 0.5012000000000001,
+          "bytes": 485117,
+          "service_ms": 1.4579,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 46.97070002555847,
+          "solver_ms": 0.9573999999999999,
+          "queue_ms": 0.0719,
+          "encode_ms": 0.553,
+          "bytes": 485141,
+          "service_ms": 1.5252,
+          "cache": false,
+          "workers": 1
+        }
+      ],
+      "cached": [
+        {
+          "wall_ms": 31.202200055122375,
+          "solver_ms": 0.9573999999999999,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485141,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 30.35989999771118,
+          "solver_ms": 0.9573999999999999,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485141,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 31.45279997587204,
+          "solver_ms": 0.9573999999999999,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485141,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 15.709500014781952,
+          "solver_ms": 0.9573999999999999,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485141,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 30.423799991607666,
+          "solver_ms": 0.9573999999999999,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485141,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "points": 1682,
+      "workers": 4,
+      "kernel": 0.5375,
+      "service": 1.1359,
+      "encode": 0.5666,
+      "queue": 0.0755,
+      "bytes": 485117,
+      "wall": 45.9189,
+      "cacheWall": 30.7597,
+      "CPU_ms_7": 62.5,
+      "cpu_pct_1core": 21.1,
+      "rss_end_MiB": 10.28,
+      "peak_MiB": 10.32,
+      "trials": [
+        {
+          "wall_ms": 32.14010000228882,
+          "solver_ms": 0.5375,
+          "queue_ms": 0.07279999999999999,
+          "encode_ms": 0.5849,
+          "bytes": 485117,
+          "service_ms": 1.1359,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 30.994400024414062,
+          "solver_ms": 0.5849,
+          "queue_ms": 0.0798,
+          "encode_ms": 0.5833,
+          "bytes": 485117,
+          "service_ms": 1.1841,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 45.310099959373474,
+          "solver_ms": 0.4642,
+          "queue_ms": 0.0673,
+          "encode_ms": 0.5328,
+          "bytes": 485117,
+          "service_ms": 1.0126,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 45.918899953365326,
+          "solver_ms": 0.5162,
+          "queue_ms": 0.07550000000000001,
+          "encode_ms": 0.5666,
+          "bytes": 485117,
+          "service_ms": 1.0968,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 46.67019999027252,
+          "solver_ms": 0.5659000000000001,
+          "queue_ms": 0.07629999999999999,
+          "encode_ms": 0.5553999999999999,
+          "bytes": 485141,
+          "service_ms": 1.1366,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 48.10759997367859,
+          "solver_ms": 0.45,
+          "queue_ms": 0.0787,
+          "encode_ms": 0.5023,
+          "bytes": 485113,
+          "service_ms": 0.9657,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 46.70969998836517,
+          "solver_ms": 0.5592,
+          "queue_ms": 0.0725,
+          "encode_ms": 0.5719,
+          "bytes": 485117,
+          "service_ms": 1.1458,
+          "cache": false,
+          "workers": 4
+        }
+      ],
+      "cached": [
+        {
+          "wall_ms": 30.759700000286102,
+          "solver_ms": 0.5592,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485117,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 31.135200023651123,
+          "solver_ms": 0.5592,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485117,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 30.201000034809113,
+          "solver_ms": 0.5592,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485117,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 31.575999975204468,
+          "solver_ms": 0.5592,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485117,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 5.028999984264374,
+          "solver_ms": 0.5592,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 485117,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        }
+      ]
+    },
+    {
+      "n": 101,
+      "points": 10202,
+      "workers": 1,
+      "kernel": 5.8776,
+      "service": 10.0278,
+      "encode": 4.0899,
+      "queue": 0.0804,
+      "bytes": 2916329,
+      "wall": 77.6207,
+      "cacheWall": 62.3511,
+      "CPU_ms_7": 140.625,
+      "cpu_pct_1core": 26.6,
+      "rss_end_MiB": 28.8,
+      "peak_MiB": 30.86,
+      "trials": [
+        {
+          "wall_ms": 89.90270000696182,
+          "solver_ms": 5.8141,
+          "queue_ms": 0.0878,
+          "encode_ms": 3.9373000000000005,
+          "bytes": 2916329,
+          "service_ms": 9.7708,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 77.62070000171661,
+          "solver_ms": 6.0391,
+          "queue_ms": 0.0804,
+          "encode_ms": 4.089899999999999,
+          "bytes": 2916329,
+          "service_ms": 10.144,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 61.928999960422516,
+          "solver_ms": 8.0557,
+          "queue_ms": 0.0769,
+          "encode_ms": 4.1335,
+          "bytes": 2916329,
+          "service_ms": 12.2032,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 76.71729999780655,
+          "solver_ms": 5.8776,
+          "queue_ms": 0.0805,
+          "encode_ms": 4.1291,
+          "bytes": 2916329,
+          "service_ms": 10.0278,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 61.1259999871254,
+          "solver_ms": 5.8345,
+          "queue_ms": 0.0795,
+          "encode_ms": 3.9024,
+          "bytes": 2916329,
+          "service_ms": 9.753,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 78.58120000362396,
+          "solver_ms": 5.741099999999999,
+          "queue_ms": 0.08270000000000001,
+          "encode_ms": 4.0531,
+          "bytes": 2916351,
+          "service_ms": 9.815900000000001,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 77.87970000505447,
+          "solver_ms": 5.9536,
+          "queue_ms": 0.077,
+          "encode_ms": 4.2878,
+          "bytes": 2916329,
+          "service_ms": 10.2576,
+          "cache": false,
+          "workers": 1
+        }
+      ],
+      "cached": [
+        {
+          "wall_ms": 61.73690003156662,
+          "solver_ms": 5.9536,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 62.82839995622635,
+          "solver_ms": 5.9536,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 75.25510001182556,
+          "solver_ms": 5.9536,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 62.35109996795654,
+          "solver_ms": 5.9536,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 61.654500007629395,
+          "solver_ms": 5.9536,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        }
+      ]
+    },
+    {
+      "n": 101,
+      "points": 10202,
+      "workers": 4,
+      "kernel": 2.1636,
+      "service": 6.2245,
+      "encode": 4.0319,
+      "queue": 0.082,
+      "bytes": 2916329,
+      "wall": 76.7549,
+      "cacheWall": 60.5253,
+      "CPU_ms_7": 187.5,
+      "cpu_pct_1core": 35.5,
+      "rss_end_MiB": 30.25,
+      "peak_MiB": 32.23,
+      "trials": [
+        {
+          "wall_ms": 76.89989995956421,
+          "solver_ms": 2.2293,
+          "queue_ms": 0.0869,
+          "encode_ms": 3.9798000000000004,
+          "bytes": 2916329,
+          "service_ms": 6.2245,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 75.71200001239777,
+          "solver_ms": 2.1635999999999997,
+          "queue_ms": 0.0805,
+          "encode_ms": 4.1000000000000005,
+          "bytes": 2916353,
+          "service_ms": 6.282699999999999,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 75.97869998216629,
+          "solver_ms": 2.3267,
+          "queue_ms": 0.0816,
+          "encode_ms": 4.0122,
+          "bytes": 2916329,
+          "service_ms": 6.3552,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 76.91939997673035,
+          "solver_ms": 2.1205,
+          "queue_ms": 0.07669999999999999,
+          "encode_ms": 3.9575,
+          "bytes": 2916329,
+          "service_ms": 6.0914,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 78.30230003595352,
+          "solver_ms": 1.971,
+          "queue_ms": 0.0832,
+          "encode_ms": 4.031899999999999,
+          "bytes": 2916327,
+          "service_ms": 6.0193,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 61.423099994659424,
+          "solver_ms": 2.1776999999999997,
+          "queue_ms": 0.082,
+          "encode_ms": 4.221500000000001,
+          "bytes": 2916353,
+          "service_ms": 6.4133000000000004,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 76.7548999786377,
+          "solver_ms": 2.1336,
+          "queue_ms": 0.0842,
+          "encode_ms": 4.0329,
+          "bytes": 2916329,
+          "service_ms": 6.1811,
+          "cache": false,
+          "workers": 4
+        }
+      ],
+      "cached": [
+        {
+          "wall_ms": 61.11630004644394,
+          "solver_ms": 2.1336,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 60.5252999663353,
+          "solver_ms": 2.1336,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 48.10979998111725,
+          "solver_ms": 2.1336,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 44.78549998998642,
+          "solver_ms": 2.1336,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 75.29030001163483,
+          "solver_ms": 2.1336,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 2916329,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        }
+      ]
+    },
+    {
+      "n": 201,
+      "points": 40402,
+      "workers": 1,
+      "kernel": 23.415,
+      "service": 40.2257,
+      "encode": 16.7945,
+      "queue": 0.0797,
+      "bytes": 11506464,
+      "wall": 196.3356,
+      "cacheWall": 149.5406,
+      "CPU_ms_7": 328.125,
+      "cpu_pct_1core": 23.5,
+      "rss_end_MiB": 96.69,
+      "peak_MiB": 104.81,
+      "trials": [
+        {
+          "wall_ms": 193.31559997797012,
+          "solver_ms": 23.5048,
+          "queue_ms": 0.0804,
+          "encode_ms": 16.9623,
+          "bytes": 11506464,
+          "service_ms": 40.481700000000004,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 197.97060000896454,
+          "solver_ms": 23.7415,
+          "queue_ms": 0.0804,
+          "encode_ms": 17.065,
+          "bytes": 11506464,
+          "service_ms": 40.833099999999995,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 195.4594999551773,
+          "solver_ms": 23.415,
+          "queue_ms": 0.0785,
+          "encode_ms": 16.7945,
+          "bytes": 11506462,
+          "service_ms": 40.2257,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 200.5659999847412,
+          "solver_ms": 23.5213,
+          "queue_ms": 0.0825,
+          "encode_ms": 16.7716,
+          "bytes": 11506464,
+          "service_ms": 40.309,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 208.2752999663353,
+          "solver_ms": 22.702199999999998,
+          "queue_ms": 0.07830000000000001,
+          "encode_ms": 15.820500000000001,
+          "bytes": 11506486,
+          "service_ms": 38.536500000000004,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 196.33560001850128,
+          "solver_ms": 23.192500000000003,
+          "queue_ms": 0.0797,
+          "encode_ms": 16.807599999999997,
+          "bytes": 11506486,
+          "service_ms": 40.016000000000005,
+          "cache": false,
+          "workers": 1
+        },
+        {
+          "wall_ms": 163.2183000445366,
+          "solver_ms": 23.012500000000003,
+          "queue_ms": 0.0697,
+          "encode_ms": 16.7799,
+          "bytes": 11506486,
+          "service_ms": 39.8067,
+          "cache": false,
+          "workers": 1
+        }
+      ],
+      "cached": [
+        {
+          "wall_ms": 133.683699965477,
+          "solver_ms": 23.012500000000003,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506486,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 149.54060000181198,
+          "solver_ms": 23.012500000000003,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506486,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 134.43309998512268,
+          "solver_ms": 23.012500000000003,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506486,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 150.3488000035286,
+          "solver_ms": 23.012500000000003,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506486,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        },
+        {
+          "wall_ms": 152.66540002822876,
+          "solver_ms": 23.012500000000003,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506486,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 1
+        }
+      ]
+    },
+    {
+      "n": 201,
+      "points": 40402,
+      "workers": 4,
+      "kernel": 8.0956,
+      "service": 24.9556,
+      "encode": 16.8302,
+      "queue": 0.079,
+      "bytes": 11506462,
+      "wall": 162.4508,
+      "cacheWall": 136.919,
+      "CPU_ms_7": 125.0,
+      "cpu_pct_1core": 10.7,
+      "rss_end_MiB": 97.46,
+      "peak_MiB": 105.59,
+      "trials": [
+        {
+          "wall_ms": 162.45080000162125,
+          "solver_ms": 8.111,
+          "queue_ms": 0.0757,
+          "encode_ms": 16.4172,
+          "bytes": 11506460,
+          "service_ms": 24.5437,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 149.97389996051788,
+          "solver_ms": 7.969600000000001,
+          "queue_ms": 0.07100000000000001,
+          "encode_ms": 16.8302,
+          "bytes": 11506484,
+          "service_ms": 24.8155,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 181.76330000162125,
+          "solver_ms": 8.0956,
+          "queue_ms": 0.0996,
+          "encode_ms": 17.2328,
+          "bytes": 11506462,
+          "service_ms": 25.346400000000003,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 166.06619995832443,
+          "solver_ms": 7.6229000000000005,
+          "queue_ms": 0.08220000000000001,
+          "encode_ms": 16.1527,
+          "bytes": 11506486,
+          "service_ms": 23.790100000000002,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 153.69969999790192,
+          "solver_ms": 8.2996,
+          "queue_ms": 0.077,
+          "encode_ms": 16.6419,
+          "bytes": 11506462,
+          "service_ms": 24.9556,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 151.3216000199318,
+          "solver_ms": 8.407,
+          "queue_ms": 0.079,
+          "encode_ms": 17.2532,
+          "bytes": 11506460,
+          "service_ms": 25.674599999999998,
+          "cache": false,
+          "workers": 4
+        },
+        {
+          "wall_ms": 166.04729998111725,
+          "solver_ms": 7.981800000000001,
+          "queue_ms": 0.0821,
+          "encode_ms": 17.0723,
+          "bytes": 11506484,
+          "service_ms": 25.067800000000002,
+          "cache": false,
+          "workers": 4
+        }
+      ],
+      "cached": [
+        {
+          "wall_ms": 120.76309996843338,
+          "solver_ms": 7.981800000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506484,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 149.90630000829697,
+          "solver_ms": 7.981800000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506484,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 137.4079999923706,
+          "solver_ms": 7.981800000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506484,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 136.9190000295639,
+          "solver_ms": 7.981800000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506484,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        },
+        {
+          "wall_ms": 120.87999999523163,
+          "solver_ms": 7.981800000000001,
+          "queue_ms": 0.0,
+          "encode_ms": 0.0,
+          "bytes": 11506484,
+          "service_ms": 0.0,
+          "cache": true,
+          "workers": 4
+        }
+      ]
+    }
+  ]
+}

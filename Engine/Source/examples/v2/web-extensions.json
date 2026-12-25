@@ -1,0 +1,5 @@
+{
+  "schema": "roomtone.compute/2.0",
+  "method": "extensions",
+  "input": {}
+}

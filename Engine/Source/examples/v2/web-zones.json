@@ -1,0 +1,56 @@
+{
+  "schema": "roomtone.compute/2.0",
+  "method": "zones",
+  "input": {
+    "environment": {
+      "ignore_attenuation": true
+    },
+    "hz": [
+      1000
+    ],
+    "times_s": [
+      0,
+      0.2,
+      2,
+      20
+    ],
+    "zones": [
+      {
+        "id": "a",
+        "volume_m3": 100,
+        "loss_area_m2": [
+          0
+        ],
+        "initial_j": [
+          1
+        ],
+        "source_w": [
+          0
+        ]
+      },
+      {
+        "id": "b",
+        "volume_m3": 200,
+        "loss_area_m2": [
+          0
+        ],
+        "initial_j": [
+          0
+        ],
+        "source_w": [
+          0
+        ]
+      }
+    ],
+    "links": [
+      {
+        "a": "a",
+        "b": "b",
+        "area_m2": 2,
+        "transmission": [
+          0.5
+        ]
+      }
+    ]
+  }
+}

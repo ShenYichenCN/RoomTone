@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-22T14:42:09.191Z-21883a90-375a-4393-96f2-6ff8fd3b7c80",
+  "start": "2026-12-22T14:42:09.191Z",
+  "studio": "1.0.5",
+  "enginePackage": "1.0.4 RC3",
+  "platform": "Win32",
+  "events": [
+    {
+      "seq": 1,
+      "time": "2026-12-22T14:42:09.191Z",
+      "level": "信息",
+      "kind": "开始",
+      "heapBytes": 6202469,
+      "room": [
+        10,
+        7,
+        3.5
+      ],
+      "sources": 1,
+      "receivers": 2
+    },
+    {
+      "seq": 2,
+      "time": "2026-12-22T14:42:09.263Z",
+      "level": "关键",
+      "kind": "done",
+      "heapBytes": 6355292,
+      "task": 2,
+      "ms": 5.2,
+      "room": [
+        10,
+        7,
+        3.5
+      ],
+      "sources": 1,
+      "receivers": 2,
+      "grid": 81,
+      "materials": 2
+    },
+    {
+      "seq": 3,
+      "time": "2026-12-22T14:42:09.268Z",
+      "level": "关键",
+      "kind": "result",
+      "heapBytes": 6355292,
+      "task": "2",
+      "ms": 5.3,
+      "points": 6561
+    },
+    {
+      "seq": 4,
+      "time": "2026-12-22T14:42:09.280Z",
+      "level": "关键",
+      "kind": "analyze",
+      "heapBytes": 6355292,
+      "ms": 7,
+      "room": [
+        10,
+        7,
+        3.5
+      ],
+      "sources": 1,
+      "receivers": 2,
+      "grid": 81,
+      "materials": 2
+    },
+    {
+      "seq": 5,
+      "time": "2026-12-22T14:42:09.318Z",
+      "level": "信息",
+      "kind": "结束",
+      "heapBytes": 9194398
+    }
+  ],
+  "count": 5,
+  "dropped": 0,
+  "completed": 1,
+  "end": "2026-12-22T14:42:09.318Z"
+}

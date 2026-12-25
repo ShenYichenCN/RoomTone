@@ -1,0 +1,27 @@
+{
+  "dll": "c14d75e3805f147ebdb1d07227ac52d99bd09c09c546b61dfd24ec3ce344e906",
+  "exe": "59963339acb80addea73b94a611cd561dcd6ca11753e4c6b66fc54218e22ea5f",
+  "python": "3.15.2",
+  "C#": "C# P/Invoke consumer passed: ABI 1, fixed layout, 11 scalar vectors, explicit null error.",
+  "python_count": 11,
+  "batch": {
+    "count": 13,
+    "statuses": [
+      0,
+      -4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_count_test": 65536
+  },
+  "bounded_batch_recovery": true
+}

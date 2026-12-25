@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "name": "录音室演示",
+  "preset": "studio",
+  "room": {
+    "size": [
+      5.4,
+      7.2,
+      2.8
+    ],
+    "listener": [
+      2.7,
+      5.55,
+      1.4
+    ],
+    "yaw": 0,
+    "temp": 20,
+    "rays": 512,
+    "bounces": 64,
+    "scatter": 0.18,
+    "walls": [
+      {
+        "material": "flat20",
+        "alpha": [
+          0.2,
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "material": "flat60",
+        "alpha": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "material": "flat50",
+        "alpha": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "material": "flat20",
+        "alpha": [
+          0.2,
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "material": "flat30",
+        "alpha": [
+          0.3,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "material": "flat20",
+        "alpha": [
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "demo-main",
+      "name": "主监听",
+      "pos": [
+        2.7,
+        1.35,
+        1.25
+      ],
+      "enabled": true,
+      "level": 0,
+      "stimulus": "clap",
+      "audioName": "",
+      "customAudio": null
+    },
+    {
+      "id": "demo-reference",
+      "name": "侧墙参考",
+      "pos": [
+        1.0,
+        2.1,
+        1.1
+      ],
+      "enabled": true,
+      "level": -3,
+      "stimulus": "tone",
+      "audioName": "",
+      "customAudio": null
+    }
+  ],
+  "selectedId": "demo-main",
+  "coincident": false
+}

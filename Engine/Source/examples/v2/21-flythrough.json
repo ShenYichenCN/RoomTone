@@ -1,0 +1,74 @@
+{
+  "schema": "roomtone.compute/2.0",
+  "method": "flythrough",
+  "input": {
+    "environment": {
+      "temperature_c": 20,
+      "humidity_pct": 50,
+      "pressure_kpa": 101.325
+    },
+    "size_m": [
+      7,
+      6,
+      3.5
+    ],
+    "reference_hz": 1000,
+    "reference": "Synthetic impulse, prescribed specular coefficients",
+    "reflection": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "receiver": [
+      {
+        "time_s": 0,
+        "pos_m": [
+          4.1,
+          3.1,
+          1.6
+        ]
+      },
+      {
+        "time_s": 1,
+        "pos_m": [
+          4.1,
+          3.2,
+          1.6
+        ]
+      }
+    ],
+    "sample_rate_hz": 48000,
+    "first_frame": 0,
+    "frames": 2048,
+    "voices": [
+      {
+        "source": [
+          {
+            "time_s": 0,
+            "pos_m": [
+              1.1,
+              2.2,
+              1.3
+            ]
+          },
+          {
+            "time_s": 1,
+            "pos_m": [
+              3,
+              2.2,
+              1.3
+            ]
+          }
+        ],
+        "start_frame": 0,
+        "samples": [
+          1
+        ],
+        "gain_db": 0
+      }
+    ]
+  }
+}

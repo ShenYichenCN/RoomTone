@@ -1,0 +1,506 @@
+[
+  {
+    "name": "客厅",
+    "id": "suite0",
+    "room": [
+      6,
+      5,
+      2.8
+    ],
+    "category": "住宅",
+    "description": "沙发区与靠窗副座，比较软装影响",
+    "title": "客厅 · 模拟",
+    "sourceCount": 2,
+    "receivers": 2,
+    "parts": 6,
+    "materials": [
+      "ST_gypsum",
+      "ST_glass",
+      "ST_gypsum",
+      "ST_timber",
+      "ST_wood",
+      "ST_gypsum"
+    ],
+    "patches": 4,
+    "barriers": 1,
+    "checksum": "f6515652400e62afe65e472e0ebdaf74cc5e8714ede2add1dfd4eb2b9e42c68c",
+    "gridHash": "1e1ee65990c8e51b619913047b4793220c23bffa43806ed9c91e0ebe3a3fa0fb",
+    "file": "01-客厅.rtp"
+  },
+  {
+    "name": "卧室",
+    "id": "suite1",
+    "room": [
+      4,
+      5,
+      2.7
+    ],
+    "category": "住宅",
+    "description": "床头双点与床侧单声源",
+    "title": "卧室 · 模拟",
+    "sourceCount": 1,
+    "receivers": 2,
+    "parts": 5,
+    "materials": [
+      "ST_gypsum",
+      "ST_gypsum",
+      "ST_timber",
+      "ST_glass",
+      "ST_wood",
+      "ST_gypsum"
+    ],
+    "patches": 3,
+    "barriers": 1,
+    "checksum": "e0c3c1ba7b0296b9b88409aeca3cbef69dca1ec4c06f85b22521f8f57d45185b",
+    "gridHash": "0e5233d9c8e72ba664932d242b6e3586d54f678c1866da86b49ac4fa3767b702",
+    "file": "02-卧室.rtp"
+  },
+  {
+    "name": "书房",
+    "id": "suite2",
+    "room": [
+      4,
+      4,
+      2.8
+    ],
+    "category": "住宅",
+    "description": "书桌近场与背墙书架",
+    "title": "书房 · 模拟",
+    "sourceCount": 2,
+    "receivers": 1,
+    "parts": 5,
+    "materials": [
+      "ST_gypsum",
+      "ST_glass",
+      "ST_plaster",
+      "ST_gypsum",
+      "ST_wood",
+      "ST_gypsum"
+    ],
+    "patches": 3,
+    "barriers": 0,
+    "checksum": "91e81bfebe31712459fce16d5e293ee25d4bce18b8d2a11e9cb77e20e5ca5cc9",
+    "gridHash": "e332553cf997bab49f9cb409a37d8789623a4f20120d1c84b192a80fdc5374d4",
+    "file": "03-书房.rtp"
+  },
+  {
+    "name": "Hi-Fi 听音室",
+    "id": "suite3",
+    "room": [
+      5,
+      7,
+      3
+    ],
+    "category": "制作与监听",
+    "description": "内倾双声道，对称侧墙处理",
+    "title": "Hi-Fi 听音室 · 模拟",
+    "sourceCount": 2,
+    "receivers": 3,
+    "parts": 7,
+    "materials": [
+      "ST_timber",
+      "ST_timber",
+      "ST_slat",
+      "ST_felt",
+      "ST_wood",
+      "ST_tile"
+    ],
+    "patches": 5,
+    "barriers": 1,
+    "checksum": "768de6fdbb076d4f7d7c071add77fe5a636892c2c3acd4feb2f2b1c27cdd30dc",
+    "gridHash": "ad25a67978be4cfb0de808bc77fb64fcdec51e37084aeeede318b77bde879c69",
+    "file": "04-Hi-Fi 听音室.rtp"
+  },
+  {
+    "name": "家庭影院",
+    "id": "suite4",
+    "room": [
+      6,
+      9,
+      3
+    ],
+    "category": "制作与监听",
+    "description": "前置三声道、两只环绕与低音炮",
+    "title": "家庭影院 · 模拟",
+    "sourceCount": 6,
+    "receivers": 4,
+    "parts": 13,
+    "materials": [
+      "ST_felt",
+      "ST_felt",
+      "ST_wool",
+      "ST_felt",
+      "ST_carpet",
+      "ST_tile"
+    ],
+    "patches": 13,
+    "barriers": 0,
+    "checksum": "db8aba0b336bb5ea195ead37a9ff4b80ea96346dfb1ab2689326dd12a697ab30",
+    "gridHash": "ef568d808d570bdb8ee40bb435e1d9dce1e4c6bf7e9903cfb3ed4cd7baf18e36",
+    "file": "05-家庭影院.rtp"
+  },
+  {
+    "name": "录音棚",
+    "id": "suite5",
+    "room": [
+      7,
+      9,
+      4
+    ],
+    "category": "制作与监听",
+    "description": "录音区与控制位，以透射屏近似观察窗",
+    "title": "录音棚 · 模拟",
+    "sourceCount": 2,
+    "receivers": 2,
+    "parts": 9,
+    "materials": [
+      "ST_timber",
+      "ST_slat",
+      "ST_felt",
+      "ST_plaster",
+      "ST_wood",
+      "ST_tile"
+    ],
+    "patches": 7,
+    "barriers": 2,
+    "checksum": "bb0b118c1e9ccd3e68f72e2835f199230133c3397e8794886c1d44f116e05e41",
+    "gridHash": "4ca811cb76557cea21a934fbb91a01448ea96e8ed44f5eb197ed7abdd1d616bd",
+    "file": "06-录音棚.rtp"
+  },
+  {
+    "name": "混音室",
+    "id": "suite6",
+    "room": [
+      5,
+      6,
+      3
+    ],
+    "category": "制作与监听",
+    "description": "近场三角摆位与顶棚吸声",
+    "title": "混音室 · 模拟",
+    "sourceCount": 2,
+    "receivers": 2,
+    "parts": 7,
+    "materials": [
+      "ST_felt",
+      "ST_felt",
+      "ST_slat",
+      "ST_wool",
+      "ST_wood",
+      "ST_tile"
+    ],
+    "patches": 6,
+    "barriers": 1,
+    "checksum": "9c77987b0a64122ddf0a6d9bcea538c63c041947a97e3823ce7e34dc89a35e33",
+    "gridHash": "d40e8af470ca82fd9c69af21f54ea158925caec20c440a168f8b27d8d9dff0cd",
+    "file": "07-混音室.rtp"
+  },
+  {
+    "name": "音乐监听室",
+    "id": "suite7",
+    "room": [
+      6,
+      8,
+      3.3
+    ],
+    "category": "制作与监听",
+    "description": "主、副监听位及后墙扩散",
+    "title": "音乐监听室 · 模拟",
+    "sourceCount": 2,
+    "receivers": 2,
+    "parts": 8,
+    "materials": [
+      "ST_timber",
+      "ST_timber",
+      "ST_slat",
+      "ST_felt",
+      "ST_wood",
+      "ST_gypsum"
+    ],
+    "patches": 8,
+    "barriers": 0,
+    "checksum": "691b4d06bd3e7ef65ffc70f31d086240a29c963424a73f3efe7c736d023be478",
+    "gridHash": "4b118ae2cbf9597d2a42847d0b1b35650f0448618252af884d7dda4e6ac25284",
+    "file": "08-音乐监听室.rtp"
+  },
+  {
+    "name": "广播室",
+    "id": "suite8",
+    "room": [
+      4,
+      5,
+      3
+    ],
+    "category": "制作与监听",
+    "description": "两名播音员与对坐工位",
+    "title": "广播室 · 模拟",
+    "sourceCount": 2,
+    "receivers": 2,
+    "parts": 8,
+    "materials": [
+      "ST_felt",
+      "ST_wool",
+      "ST_felt",
+      "ST_glass",
+      "ST_carpet",
+      "ST_tile"
+    ],
+    "patches": 7,
+    "barriers": 1,
+    "checksum": "f403d63e4d140a2e90e32eb055fd19599efc9feed9db4dc29e2ac8c9b843e2ce",
+    "gridHash": "8e4bd392cc48c42e68fddc3eb2cc5ec7ab0644a2ea5fa492ff01ab4cb16bc85e",
+    "file": "09-广播室.rtp"
+  },
+  {
+    "name": "办公室",
+    "id": "suite9",
+    "room": [
+      8,
+      10,
+      3
+    ],
+    "category": "教学与办公",
+    "description": "两排工位和中隔断",
+    "title": "办公室 · 模拟",
+    "sourceCount": 1,
+    "receivers": 6,
+    "parts": 15,
+    "materials": [
+      "ST_glass",
+      "ST_gypsum",
+      "ST_plaster",
+      "ST_gypsum",
+      "ST_carpet",
+      "ST_tile"
+    ],
+    "patches": 13,
+    "barriers": 1,
+    "checksum": "27fe10d042d8ff83228d549c49552428a8025bf3f92f0a31ae6c80892354e712",
+    "gridHash": "9716cb8e25e247025b10c6c78039768dad4cb4a7ebe3dd37f1c7b30be2f03711",
+    "file": "10-办公室.rtp"
+  },
+  {
+    "name": "会议室",
+    "id": "suite10",
+    "room": [
+      8,
+      12,
+      3.6
+    ],
+    "category": "教学与办公",
+    "description": "长桌、两端发言与四个听点",
+    "title": "会议室 · 模拟",
+    "sourceCount": 2,
+    "receivers": 4,
+    "parts": 13,
+    "materials": [
+      "ST_glass",
+      "ST_timber",
+      "ST_gypsum",
+      "ST_gypsum",
+      "ST_carpet",
+      "ST_tile"
+    ],
+    "patches": 13,
+    "barriers": 0,
+    "checksum": "1d97c322535b9a8285bd100154c0550ef89b931ec112ae594cad9c820cb0ce5f",
+    "gridHash": "fa4e7cfeb99122a481d68660e8c31c27be6b5ed10d85550ff9bbe5ea83c77ab9",
+    "file": "11-会议室.rtp"
+  },
+  {
+    "name": "教室",
+    "id": "suite11",
+    "room": [
+      9,
+      10,
+      3.6
+    ],
+    "category": "教学与办公",
+    "description": "讲台与前中后三排听点",
+    "title": "教室 · 模拟",
+    "sourceCount": 1,
+    "receivers": 9,
+    "parts": 21,
+    "materials": [
+      "ST_glass",
+      "ST_plaster",
+      "ST_gypsum",
+      "ST_plaster",
+      "ST_wood",
+      "ST_tile"
+    ],
+    "patches": 20,
+    "barriers": 1,
+    "checksum": "8e90b618f46c68c4181e1380e053457a53ec5c4b98926337ebd7465d3e3f1a64",
+    "gridHash": "cfa8128641d965e9c5c8737930dbbfe32f6ea2d278e7b1856e49f6ac2890932c",
+    "file": "12-教室.rtp"
+  },
+  {
+    "name": "报告厅",
+    "id": "suite12",
+    "room": [
+      14,
+      20,
+      6
+    ],
+    "category": "演出与公共空间",
+    "description": "主扩与后场补声，三排覆盖",
+    "title": "报告厅 · 模拟",
+    "sourceCount": 3,
+    "receivers": 6,
+    "parts": 43,
+    "materials": [
+      "ST_timber",
+      "ST_timber",
+      "ST_felt",
+      "ST_plaster",
+      "ST_carpet",
+      "ST_tile"
+    ],
+    "patches": 43,
+    "barriers": 0,
+    "checksum": "0bc0277451468ae66e655e999f69833b0f1c4bdcae23ce0a6629045ceb6be71d",
+    "gridHash": "e32fabc1c72fa79f0aaef8258e9c1da8f3b29c21fefebd92a8825d8d6e645158",
+    "file": "13-报告厅.rtp"
+  },
+  {
+    "name": "礼堂",
+    "id": "suite13",
+    "room": [
+      18,
+      25,
+      8
+    ],
+    "category": "演出与公共空间",
+    "description": "礼台、幕布与双侧观众席",
+    "title": "礼堂 · 模拟",
+    "sourceCount": 2,
+    "receivers": 6,
+    "parts": 64,
+    "materials": [
+      "ST_plaster",
+      "ST_plaster",
+      "ST_curtain",
+      "ST_timber",
+      "ST_wood",
+      "ST_gypsum"
+    ],
+    "patches": 64,
+    "barriers": 0,
+    "checksum": "9a964aba115e7925fb99a3ada9c8f45e87f33857be035390170e044c6799c520",
+    "gridHash": "cba09b1a89549c9b4c789b460e01901fa146217875a8ffac96efb7df5f382ad4",
+    "file": "14-礼堂.rtp"
+  },
+  {
+    "name": "音乐厅",
+    "id": "suite14",
+    "room": [
+      22,
+      32,
+      12
+    ],
+    "category": "演出与公共空间",
+    "description": "舞台三声部与两侧听区",
+    "title": "音乐厅 · 模拟",
+    "sourceCount": 3,
+    "receivers": 6,
+    "parts": 79,
+    "materials": [
+      "ST_timber",
+      "ST_timber",
+      "ST_slat",
+      "ST_timber",
+      "ST_wood",
+      "ST_plaster"
+    ],
+    "patches": 79,
+    "barriers": 0,
+    "checksum": "d5dcceb994d95e808a0d8daa6cb63fd6cba8afd387f7b39b93d605baa4cb521d",
+    "gridHash": "fe0ebad13efa92c5059faed6c563269d5a339f8f5e09078435c475681fac623c",
+    "file": "15-音乐厅.rtp"
+  },
+  {
+    "name": "剧院",
+    "id": "suite15",
+    "room": [
+      20,
+      24,
+      10
+    ],
+    "category": "演出与公共空间",
+    "description": "台口分区、侧翼与乐池前排",
+    "title": "剧院 · 模拟",
+    "sourceCount": 3,
+    "receivers": 7,
+    "parts": 64,
+    "materials": [
+      "ST_timber",
+      "ST_timber",
+      "ST_felt",
+      "ST_curtain",
+      "ST_carpet",
+      "ST_gypsum"
+    ],
+    "patches": 62,
+    "barriers": 2,
+    "checksum": "f8780b63052c16dc36d75a4ebafa04b98ac374cdeb825d0e1b357730f1e89cf7",
+    "gridHash": "5050466edfa73248227decf6ca63e2403c0a3e3f4217668c98ab0a82e94d77d4",
+    "file": "16-剧院.rtp"
+  },
+  {
+    "name": "教堂",
+    "id": "suite16",
+    "room": [
+      16,
+      30,
+      14
+    ],
+    "category": "演出与公共空间",
+    "description": "中轴讲坛、长椅与两列柱子",
+    "title": "教堂 · 模拟",
+    "sourceCount": 1,
+    "receivers": 6,
+    "parts": 26,
+    "materials": [
+      "ST_stone",
+      "ST_stone",
+      "ST_plaster",
+      "ST_plaster",
+      "ST_stone",
+      "ST_plaster"
+    ],
+    "patches": 20,
+    "barriers": 6,
+    "checksum": "fd0b31f85db22ab62f83af492ae51f2df22e63c86d6c50d1a951a770bd1ccc69",
+    "gridHash": "29d8656d091caa04c8c17cbbe6046ede9622f5f41cd4469c1f1276e85da8654d",
+    "file": "17-教堂.rtp"
+  },
+  {
+    "name": "排练室",
+    "id": "suite17",
+    "room": [
+      8,
+      12,
+      4
+    ],
+    "category": "制作与监听",
+    "description": "分声部占位与侧墙处理",
+    "title": "排练室 · 模拟",
+    "sourceCount": 3,
+    "receivers": 3,
+    "parts": 10,
+    "materials": [
+      "ST_gypsum",
+      "ST_timber",
+      "ST_slat",
+      "ST_plaster",
+      "ST_wood",
+      "ST_tile"
+    ],
+    "patches": 7,
+    "barriers": 0,
+    "checksum": "272f17cb4d3ce50f1973427a2b5d1bcf6c20a0e5f8f126a642fe7ecb58dfa18d",
+    "gridHash": "b1fc15582e3045f473c31797d1ed01e11d19d0c275293aabdd430ab3d723e173",
+    "file": "18-排练室.rtp"
+  }
+]

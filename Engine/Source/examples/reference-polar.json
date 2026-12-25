@@ -1,0 +1,71 @@
+{
+  "origin": "理论",
+  "condition": "合成单音 · 1 W 等效线性输入，非实测",
+  "hz": 1000,
+  "m": 1,
+  "axis": 0,
+  "elevation": 0,
+  "spl": 85,
+  "profile": {
+    "schema": "roomtone.polar/1",
+    "attribution": "RoomTone analytic example • rotationally symmetric • synthetic",
+    "hz": [
+      20,
+      125,
+      1000,
+      2000,
+      4000
+    ],
+    "angles_deg": [
+      0,
+      45,
+      90,
+      135,
+      180
+    ],
+    "response_db": [
+      -12,
+      -3,
+      0,
+      6,
+      -2
+    ],
+    "polar_db": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -2,
+        -3,
+        -4
+      ],
+      [
+        0,
+        -3,
+        -6,
+        -9,
+        -12
+      ],
+      [
+        0,
+        -6,
+        -12,
+        -18,
+        -24
+      ],
+      [
+        0,
+        -8,
+        -16,
+        -24,
+        -32
+      ]
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "method": "validate",
+    "input": "SI scene, closed shell or declared open domain",
+    "output": "geometry and database revisions",
+    "status": "model-specific"
+  },
+  {
+    "method": "environment",
+    "input": "air conditions and Hz",
+    "output": "speed, density, impedance and dB/m",
+    "status": "model-specific"
+  },
+  {
+    "method": "assembly",
+    "input": "layer stack",
+    "output": "normal incidence complex transfer and energy",
+    "status": "model-specific"
+  },
+  {
+    "method": "field",
+    "input": "scene and grid or octree bounds",
+    "output": "per-band Pa\u00b2 samples, masks and unresolved cells",
+    "status": "model-specific"
+  },
+  {
+    "method": "solve",
+    "input": "scene and settings",
+    "output": "per-band complex Pa by coherent group, residual Pa\u00b2 and SPL",
+    "status": "model-specific"
+  },
+  {
+    "method": "modes",
+    "input": "empty rigid cuboid",
+    "output": "Neumann eigenfrequencies",
+    "status": "model-specific"
+  },
+  {
+    "method": "statistics",
+    "input": "closed scene",
+    "output": "band decay estimates, diffuse assumptions",
+    "status": "model-specific"
+  },
+  {
+    "method": "zones",
+    "input": "reciprocal coupled volumes",
+    "output": "band energies in joules over time",
+    "status": "model-specific"
+  },
+  {
+    "method": "rays",
+    "input": "independent sources",
+    "output": "sphere track-length Pa\u00b2 histogram with power ledger",
+    "status": "model-specific"
+  },
+  {
+    "method": "hybrid",
+    "input": "independent undelayed sources, closed room",
+    "output": "coherent early term and disjoint stochastic residual",
+    "status": "limited"
+  },
+  {
+    "method": "fdtd",
+    "input": "CFL-stable uniform lattice",
+    "output": "transient Pa, CPU SIMD or OpenCL FP64",
+    "status": "model-specific"
+  },
+  {
+    "method": "fem",
+    "input": "linear tetrahedra, small dense systems",
+    "output": "experimental complex pressure",
+    "status": "limited"
+  },
+  {
+    "method": "bem",
+    "input": "triangular panels, small dense systems",
+    "output": "experimental complex pressure",
+    "status": "limited"
+  },
+  {
+    "method": "transform",
+    "input": "tagged FFT, IFFT, convolution or transfer",
+    "output": "linear or complex samples",
+    "status": "model-specific"
+  },
+  {
+    "method": "ir_metrics",
+    "input": "windowed time response",
+    "output": "Schroeder decay metrics, clarity, times and reasons",
+    "status": "model-specific"
+  },
+  {
+    "method": "calibrate",
+    "input": "known tone and provenance",
+    "output": "single frequency Pa per full scale",
+    "status": "model-specific"
+  },
+  {
+    "method": "meter",
+    "input": "normalized samples",
+    "output": "file ACZ meter, physical only with calibration",
+    "status": "model-specific"
+  },
+  {
+    "method": "compare_measurements",
+    "input": "weighted training and disjoint test IDs",
+    "output": "offset and residuals",
+    "status": "model-specific"
+  },
+  {
+    "method": "extensions",
+    "input": "empty",
+    "output": "host extension metadata",
+    "status": "model-specific"
+  },
+  {
+    "method": "catalog",
+    "input": "empty",
+    "output": "versioned method discovery",
+    "status": "model-specific"
+  },
+  {
+    "method": "motion",
+    "input": "ordered frozen poses",
+    "output": "per-path directional FOA and optional binaural transfers",
+    "status": "limited"
+  },
+  {
+    "method": "rir",
+    "input": "finite geometric response, power of two",
+    "output": "DC-free band-limited periodic kernel",
+    "status": "limited"
+  },
+  {
+    "method": "optimize",
+    "input": "fixed source lists",
+    "output": "candidate level and coverage scores",
+    "status": "model-specific"
+  },
+  {
+    "method": "design",
+    "input": "joint wall and array proposals",
+    "output": "scaled coverage, Eyring and optional finite-window clarity scores",
+    "status": "limited"
+  },
+  {
+    "method": "review_geometry",
+    "input": "scene and annotations",
+    "output": "geometric review without physical substitution",
+    "status": "model-specific"
+  },
+  {
+    "method": "sensitivity",
+    "input": "scene and independent source deviations",
+    "output": "local first-order dB RSS",
+    "status": "limited"
+  },
+  {
+    "method": "echogram",
+    "input": "one omni, shoebox",
+    "output": "experimental energy clarity and ray convergence",
+    "status": "limited"
+  },
+  {
+    "method": "tune",
+    "input": "bounded source variables",
+    "output": "local per-band optimization with full physical recalculation",
+    "status": "limited"
+  },
+  {
+    "method": "coupled",
+    "input": "wave box and specular extension",
+    "output": "two-way plane-port complex pressure",
+    "status": "experimental"
+  },
+  {
+    "method": "travel",
+    "input": "subsonic keyframes",
+    "output": "per-sample retarded time and Doppler",
+    "status": "experimental"
+  },
+  {
+    "method": "ensemble",
+    "input": "correlation and weighted hypotheses",
+    "output": "conditional variance components",
+    "status": "experimental"
+  },
+  {
+    "method": "ports",
+    "input": "tagged wave mesh, passive paths",
+    "output": "two-way port matrix, power and complex probe pressure",
+    "status": "experimental"
+  },
+  {
+    "method": "flythrough",
+    "input": "moving sources and receiver, absolute PCM block",
+    "output": "retarded direct and first reflections in ACN/SN3D",
+    "status": "experimental"
+  },
+  {
+    "method": "uncertainty",
+    "input": "paired ensemble, refined orders and optional grouped holdouts",
+    "output": "variance, sampling error, order changes and holdout residuals",
+    "status": "experimental"
+  },
+  {
+    "method": "convergence",
+    "input": "box mesh, FEM or BEM, three nested resolutions",
+    "output": "complex pressure changes and conditional refinement estimate",
+    "status": "experimental"
+  },
+  {
+    "method": "self_echo",
+    "input": "scene and reflection order",
+    "output": "scattered-only complex response at each source",
+    "status": "limited"
+  }
+]

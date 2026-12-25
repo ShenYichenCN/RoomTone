@@ -1,0 +1,1404 @@
+{
+  "materials": [
+    {
+      "id": "ST_gypsum",
+      "name": "涂装石膏板",
+      "alpha": [
+        0.12,
+        0.07,
+        0.08
+      ],
+      "scatter": 0.1,
+      "tl_db": [
+        10,
+        21,
+        28
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设空腔安装",
+      "confidence": 0
+    },
+    {
+      "id": "ST_glass",
+      "name": "玻璃面",
+      "alpha": [
+        0.12,
+        0.04,
+        0.03
+      ],
+      "scatter": 0.05,
+      "tl_db": [
+        12,
+        22,
+        26
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设封闭窗扇",
+      "confidence": 0
+    },
+    {
+      "id": "ST_plaster",
+      "name": "硬质抹灰",
+      "alpha": [
+        0.03,
+        0.04,
+        0.05
+      ],
+      "scatter": 0.07,
+      "tl_db": [
+        16,
+        26,
+        35
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设实墙基层",
+      "confidence": 0
+    },
+    {
+      "id": "ST_timber",
+      "name": "木饰面",
+      "alpha": [
+        0.18,
+        0.11,
+        0.09
+      ],
+      "scatter": 0.14,
+      "tl_db": [
+        8,
+        14,
+        18
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设薄板空腔",
+      "confidence": 0
+    },
+    {
+      "id": "ST_wood",
+      "name": "木地面",
+      "alpha": [
+        0.12,
+        0.08,
+        0.09
+      ],
+      "scatter": 0.09,
+      "tl_db": [
+        12,
+        20,
+        26
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设硬基层",
+      "confidence": 0
+    },
+    {
+      "id": "ST_stone",
+      "name": "石材面",
+      "alpha": [
+        0.02,
+        0.02,
+        0.03
+      ],
+      "scatter": 0.04,
+      "tl_db": [
+        18,
+        30,
+        38
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设硬基层",
+      "confidence": 0
+    },
+    {
+      "id": "ST_felt",
+      "name": "织物饰面",
+      "alpha": [
+        0.14,
+        0.46,
+        0.58
+      ],
+      "scatter": 0.2,
+      "tl_db": [
+        1,
+        4,
+        8
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设软包及空气层",
+      "confidence": 0
+    },
+    {
+      "id": "ST_carpet",
+      "name": "满铺地毯",
+      "alpha": [
+        0.06,
+        0.29,
+        0.58
+      ],
+      "scatter": 0.12,
+      "tl_db": [
+        1,
+        3,
+        5
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设硬地面铺装",
+      "confidence": 0
+    },
+    {
+      "id": "ST_wool",
+      "name": "多孔吸声面",
+      "alpha": [
+        0.24,
+        0.74,
+        0.87
+      ],
+      "scatter": 0.18,
+      "tl_db": [
+        1,
+        3,
+        7
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设有空气层，未定义产品型号",
+      "confidence": 0
+    },
+    {
+      "id": "ST_tile",
+      "name": "吸声吊顶",
+      "alpha": [
+        0.29,
+        0.63,
+        0.7
+      ],
+      "scatter": 0.2,
+      "tl_db": [
+        3,
+        8,
+        11
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设吊装空腔",
+      "confidence": 0
+    },
+    {
+      "id": "ST_slat",
+      "name": "木条扩散面",
+      "alpha": [
+        0.12,
+        0.21,
+        0.27
+      ],
+      "scatter": 0.55,
+      "tl_db": [
+        5,
+        10,
+        14
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "平均散射，忽略细部方向响应",
+      "confidence": 0
+    },
+    {
+      "id": "ST_curtain",
+      "name": "重帘",
+      "alpha": [
+        0.1,
+        0.48,
+        0.7
+      ],
+      "scatter": 0.21,
+      "tl_db": [
+        1,
+        3,
+        7
+      ],
+      "kind": "estimated",
+      "origin": "RoomTone Studio 1.0.5 · 三带设计估值，非实测",
+      "conditions": "假设褶皱悬挂",
+      "confidence": 0
+    },
+    {
+      "id": "flat10",
+      "name": "均匀吸声 10%",
+      "alpha": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "scatter": 0,
+      "tl_db": [
+        0,
+        0,
+        0
+      ],
+      "kind": "theory",
+      "origin": "RoomTone 3.0 flat10 · 数值档，非实测",
+      "confidence": 0
+    },
+    {
+      "id": "flat20",
+      "name": "均匀吸声 20%",
+      "alpha": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "scatter": 0,
+      "tl_db": [
+        0,
+        0,
+        0
+      ],
+      "kind": "theory",
+      "origin": "RoomTone 3.0 flat20 · 数值档，非实测",
+      "confidence": 0
+    },
+    {
+      "id": "flat30",
+      "name": "均匀吸声 30%",
+      "alpha": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "scatter": 0,
+      "tl_db": [
+        0,
+        0,
+        0
+      ],
+      "kind": "theory",
+      "origin": "RoomTone 3.0 flat30 · 数值档，非实测",
+      "confidence": 0
+    },
+    {
+      "id": "flat40",
+      "name": "均匀吸声 40%",
+      "alpha": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "scatter": 0,
+      "tl_db": [
+        0,
+        0,
+        0
+      ],
+      "kind": "theory",
+      "origin": "RoomTone 3.0 flat40 · 数值档，非实测",
+      "confidence": 0
+    },
+    {
+      "id": "flat50",
+      "name": "均匀吸声 50%",
+      "alpha": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "scatter": 0,
+      "tl_db": [
+        0,
+        0,
+        0
+      ],
+      "kind": "theory",
+      "origin": "RoomTone 3.0 flat50 · 数值档，非实测",
+      "confidence": 0
+    },
+    {
+      "id": "flat60",
+      "name": "均匀吸声 60%",
+      "alpha": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "scatter": 0,
+      "tl_db": [
+        0,
+        0,
+        0
+      ],
+      "kind": "theory",
+      "origin": "RoomTone 3.0 flat60 · 数值档，非实测",
+      "confidence": 0
+    },
+    {
+      "id": "flat70",
+      "name": "均匀吸声 70%",
+      "alpha": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "scatter": 0,
+      "tl_db": [
+        0,
+        0,
+        0
+      ],
+      "kind": "theory",
+      "origin": "RoomTone 3.0 flat70 · 数值档，非实测",
+      "confidence": 0
+    },
+    {
+      "id": "flat80",
+      "name": "均匀吸声 80%",
+      "alpha": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "scatter": 0,
+      "tl_db": [
+        0,
+        0,
+        0
+      ],
+      "kind": "theory",
+      "origin": "RoomTone 3.0 flat80 · 数值档，非实测",
+      "confidence": 0
+    }
+  ],
+  "presets": [
+    {
+      "id": "rt105.panel",
+      "name": "吸音板",
+      "size_m": [
+        1.2,
+        0.05,
+        0.6
+      ],
+      "role": "patch",
+      "description": "原生表面贴片",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.25,
+        0.72,
+        0.85
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.cloud",
+      "name": "吸声云顶面投影",
+      "size_m": [
+        1.6,
+        1.2,
+        0.08
+      ],
+      "role": "patch",
+      "description": "原生表面贴片",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.23,
+        0.65,
+        0.78
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.trap",
+      "name": "低频处理面",
+      "size_m": [
+        0.65,
+        0.15,
+        1.2
+      ],
+      "role": "patch",
+      "description": "原生表面贴片",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.36,
+        0.55,
+        0.6
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.window",
+      "name": "玻璃窗",
+      "size_m": [
+        1.6,
+        0.04,
+        1.2
+      ],
+      "role": "patch",
+      "description": "原生表面贴片",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.door",
+      "name": "木门",
+      "size_m": [
+        0.9,
+        0.05,
+        2.1
+      ],
+      "role": "patch",
+      "description": "原生表面贴片",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.partition",
+      "name": "隔断",
+      "size_m": [
+        1.8,
+        0.08,
+        1.8
+      ],
+      "role": "screen",
+      "description": "原生透射隔断",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": [
+        3,
+        10,
+        17
+      ],
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.table",
+      "name": "工作台",
+      "size_m": [
+        1.5,
+        0.75,
+        0.78
+      ],
+      "role": "floor",
+      "description": "地面吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.09,
+        0.07,
+        0.06
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.chair",
+      "name": "座椅",
+      "size_m": [
+        0.48,
+        0.5,
+        0.9
+      ],
+      "role": "floor",
+      "description": "地面吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.11,
+        0.28,
+        0.35
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.stage",
+      "name": "舞台",
+      "size_m": [
+        3,
+        1.6,
+        0.4
+      ],
+      "role": "floor",
+      "description": "地面吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.16,
+        0.12,
+        0.1
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.rack",
+      "name": "音频设备架",
+      "size_m": [
+        0.6,
+        0.55,
+        1.1
+      ],
+      "role": "barrier",
+      "description": "几何遮挡与透射",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": [
+        2,
+        5,
+        9
+      ],
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.wall",
+      "name": "墙体",
+      "size_m": [
+        3,
+        0.16,
+        2.5
+      ],
+      "role": "barrier",
+      "description": "几何遮挡与透射",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": [
+        10,
+        19,
+        27
+      ],
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.pillar",
+      "name": "柱子",
+      "size_m": [
+        0.4,
+        0.4,
+        2.5
+      ],
+      "role": "barrier",
+      "description": "几何遮挡与透射",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": [
+        4,
+        10,
+        18
+      ],
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.stairs",
+      "name": "楼梯包络",
+      "size_m": [
+        1,
+        2,
+        1.4
+      ],
+      "role": "barrier",
+      "description": "几何遮挡与透射",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": [
+        2,
+        6,
+        10
+      ],
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.ceiling",
+      "name": "吊顶",
+      "size_m": [
+        2,
+        2,
+        0.1
+      ],
+      "role": "ceiling",
+      "description": "顶面吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.24,
+        0.67,
+        0.81
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.sofa",
+      "name": "沙发",
+      "size_m": [
+        2,
+        0.85,
+        0.82
+      ],
+      "role": "floor",
+      "description": "地面吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.2,
+        0.58,
+        0.71
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.bed",
+      "name": "床",
+      "size_m": [
+        1.6,
+        2,
+        0.52
+      ],
+      "role": "floor",
+      "description": "地面吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.18,
+        0.49,
+        0.72
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.cabinet",
+      "name": "储物柜",
+      "size_m": [
+        1,
+        0.5,
+        1.6
+      ],
+      "role": "barrier",
+      "description": "几何遮挡与透射",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": [
+        4,
+        9,
+        14
+      ],
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.shelf",
+      "name": "书架",
+      "size_m": [
+        1,
+        0.32,
+        2
+      ],
+      "role": "wall",
+      "description": "最近墙吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.14,
+        0.32,
+        0.38
+      ],
+      "tl_dB": null,
+      "scatter": 0.55,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.floor",
+      "name": "地板",
+      "size_m": [
+        2,
+        2,
+        0.03
+      ],
+      "role": "floor",
+      "description": "地面吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.08,
+        0.09,
+        0.08
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.finish",
+      "name": "墙面饰材",
+      "size_m": [
+        1,
+        0.04,
+        1
+      ],
+      "role": "wall",
+      "description": "最近墙吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.11,
+        0.19,
+        0.22
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.rug",
+      "name": "地毯",
+      "size_m": [
+        2,
+        1.4,
+        0.02
+      ],
+      "role": "floor",
+      "description": "地面吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.06,
+        0.34,
+        0.63
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.curtain",
+      "name": "窗帘",
+      "size_m": [
+        2,
+        0.08,
+        2.2
+      ],
+      "role": "wall",
+      "description": "最近墙吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.11,
+        0.54,
+        0.72
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.decor",
+      "name": "装饰板",
+      "size_m": [
+        1,
+        0.05,
+        0.7
+      ],
+      "role": "wall",
+      "description": "最近墙吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.12,
+        0.23,
+        0.27
+      ],
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.diffuser",
+      "name": "扩散板外形",
+      "size_m": [
+        0.6,
+        0.15,
+        1.2
+      ],
+      "role": "wall",
+      "description": "最近墙吸声投影",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": [
+        0.1,
+        0.14,
+        0.19
+      ],
+      "tl_dB": null,
+      "scatter": 0.76,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.speaker",
+      "name": "音箱",
+      "size_m": [
+        0.32,
+        0.4,
+        0.95
+      ],
+      "role": "source",
+      "description": "计算声源",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": null,
+      "scatter": 0,
+      "device": {
+        "pattern": "speaker",
+        "yaw": 180,
+        "pitch": 0,
+        "horizontal": [
+          150,
+          110,
+          92
+        ],
+        "vertical": [
+          140,
+          88,
+          70
+        ],
+        "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测 · speaker"
+      },
+      "band_gain_dB": [
+        0,
+        0,
+        0
+      ],
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "计算点源，按场景指向和三带增益，未给定厂家型号或灵敏度",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.sub",
+      "name": "低音炮",
+      "size_m": [
+        0.5,
+        0.52,
+        0.5
+      ],
+      "role": "source",
+      "description": "计算声源",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": null,
+      "scatter": 0,
+      "device": {
+        "pattern": "omni",
+        "yaw": 180,
+        "pitch": 0,
+        "horizontal": [
+          150,
+          110,
+          92
+        ],
+        "vertical": [
+          140,
+          88,
+          70
+        ],
+        "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测 · sub"
+      },
+      "band_gain_dB": [
+        0,
+        -24,
+        -48
+      ],
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "计算点源，按场景指向和三带增益，未给定厂家型号或灵敏度",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.amp",
+      "name": "功放",
+      "size_m": [
+        0.45,
+        0.38,
+        0.15
+      ],
+      "role": "visual",
+      "description": "仅视觉",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "仅几何展示，不参与声学计算",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.monitor",
+      "name": "监听音箱",
+      "size_m": [
+        0.25,
+        0.28,
+        0.42
+      ],
+      "role": "source",
+      "description": "计算声源",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": null,
+      "scatter": 0,
+      "device": {
+        "pattern": "speaker",
+        "yaw": 180,
+        "pitch": 0,
+        "horizontal": [
+          140,
+          100,
+          82
+        ],
+        "vertical": [
+          120,
+          80,
+          64
+        ],
+        "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测 · monitor"
+      },
+      "band_gain_dB": [
+        0,
+        0,
+        0
+      ],
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "计算点源，按场景指向和三带增益，未给定厂家型号或灵敏度",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.lamp",
+      "name": "落地灯",
+      "size_m": [
+        0.3,
+        0.3,
+        1.5
+      ],
+      "role": "visual",
+      "description": "仅视觉",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "仅几何展示，不参与声学计算",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.art",
+      "name": "摆件",
+      "size_m": [
+        0.25,
+        0.25,
+        0.4
+      ],
+      "role": "visual",
+      "description": "仅视觉",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "仅几何展示，不参与声学计算",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.plant",
+      "name": "绿植",
+      "size_m": [
+        0.45,
+        0.45,
+        1.2
+      ],
+      "role": "visual",
+      "description": "仅视觉",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": null,
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "仅几何展示，不参与声学计算",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    },
+    {
+      "id": "rt105.isolation",
+      "name": "隔音结构",
+      "size_m": [
+        2,
+        0.15,
+        2.2
+      ],
+      "role": "screen",
+      "description": "原生透射隔断",
+      "bands_Hz": [
+        125,
+        1000,
+        4000
+      ],
+      "alpha": null,
+      "tl_dB": [
+        8,
+        16,
+        24
+      ],
+      "scatter": 0,
+      "device": null,
+      "band_gain_dB": null,
+      "units": "位置尺寸 m，角度 °，α 与散射无量纲，TL 与增益 dB",
+      "origin": "Studio 1.0.5 设计假设 · 模拟参考，非实测",
+      "condition": "无实测工况，表面法向无关三带估值；按房间投影或单次穿透近似",
+      "confidence": 0,
+      "verified": false,
+      "licence": "Studio 内置示例，未授予单独再分发许可"
+    }
+  ],
+  "frequencies": [
+    125,
+    1000,
+    4000
+  ]
+}

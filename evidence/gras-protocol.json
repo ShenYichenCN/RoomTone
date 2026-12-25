@@ -1,0 +1,6 @@
+{
+  "dataset": "TU Berlin 2018, DOI 10.14279/depositonce-6726, CC BY-SA 4.0",
+  "subset": "available monaural scenes 9–11",
+  "protocol": "retrospective, no training or tuning. Onset first sample >=10% absolute peak. Independent OLS -5 to -25 dB. No blind simulation or calibrated SPL.",
+  "hash": "59963339acb80addea73b94a611cd561dcd6ca11753e4c6b66fc54218e22ea5f"
+}

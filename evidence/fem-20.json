@@ -1,0 +1,199 @@
+{
+  "request": {
+    "schema": "roomtone.compute/2.0",
+    "method": "fem",
+    "options": {
+      "max_work": 20000000000,
+      "memory_mib": 768,
+      "timeout_ms": 300000
+    },
+    "input": {
+      "domain": {
+        "kind": "box",
+        "size_m": [
+          2,
+          1,
+          1
+        ],
+        "divisions": [
+          40,
+          20,
+          20
+        ]
+      },
+      "speed_m_s": 340,
+      "density_kg_m3": 1.2,
+      "hz": [
+        40
+      ],
+      "boundaries": {
+        "box.west": {
+          "pressure_pa": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "box.east": {
+          "impedance_pa_s_m": [
+            [
+              408,
+              0
+            ]
+          ]
+        }
+      },
+      "probes_m": [
+        [
+          0.73,
+          0.5,
+          0.5
+        ],
+        [
+          1.25,
+          0.55,
+          0.34
+        ]
+      ]
+    }
+  },
+  "response": {
+    "audit": {
+      "input_sha256": "f799e7dc3b077482d9085e6bbd75460c2fb6d8b162d2cfbd2b9c3afe63fbfebf",
+      "opencl_device_filter": null,
+      "options": {
+        "allow_fallback": true,
+        "backend": "cpu",
+        "level": "L2",
+        "max_work": 20000000000,
+        "memory_mib": 768,
+        "priority": 1,
+        "require_reviewed": false,
+        "seed": 20261224,
+        "timeout_ms": 300000,
+        "workers": 4
+      },
+      "profile": {
+        "field_db_trigger": 1.0,
+        "field_depth": 5,
+        "max_early_order_default": 2,
+        "modal_refine_ratio": 1.5,
+        "modal_relative_gate": 0.05,
+        "note": "resolution policy only. inspect residuals, truncation and input provenance",
+        "ray_count": 4096
+      },
+      "request_sha256": "461140b4a212ad60431f6a7b329c818b1d8f9b5c31ef4e03800a32874dbc7f8f",
+      "result_sha256": "190c78347721f338bc9cc64fd9d2f6d09f8025ec2455e0015a097310463af9b8",
+      "run": {
+        "algorithms": [
+          "helmholtz-fem@2",
+          "tetra-csr-gmres@2",
+          "tetra-csr-ilu0@1"
+        ],
+        "backends": [
+          "cpu-f64"
+        ],
+        "elapsed_ms": 378.6438,
+        "estimated_work": 219621917,
+        "largest_kernel_estimate_bytes": 273106264,
+        "path_cache_hits": 0,
+        "progress": [
+          1,
+          1
+        ],
+        "quality": {
+          "confidence_interval": null,
+          "grade": "within_documented_model",
+          "input_uncertainty": [],
+          "interpretation": "Empty uncertainty arrays mean unknown, never zero. Individual runs confer no field validation.",
+          "limits": [
+            "P1 tetrahedra, consistent mass; point-source singularities and mesh pollution require local refinement.",
+            "lossless homogeneous fluid, outward normal velocity, unlisted faces rigid. Linear residual measures algebraic error only. Validate mesh and frequency refinement separately."
+          ],
+          "measurement_uncertainty": [],
+          "model_error": "not quantified unless an independent comparison is given",
+          "numeric_diagnostics": [
+            {
+              "iterations": 66,
+              "matvec_entries": 745197,
+              "method": "right-ILU(0) GMRES",
+              "restart": 96,
+              "stored_coefficients": 496798,
+              "true_relative_residual": 8.576074933698134e-11
+            },
+            {
+              "hz": 40.0,
+              "min_to_max_lu_pivot": null,
+              "residual": 8.576074933698134e-11,
+              "residual_definition": "norm(Ax-b)/norm(b)",
+              "wavelength_over_max_edge": 98.14954576223629
+            }
+          ],
+          "restrictions": [],
+          "warnings": []
+        },
+        "sources": [],
+        "worker_limit": 4
+      },
+      "target": {
+        "arch": "x86_64",
+        "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "os": "windows",
+        "processors": 18
+      },
+      "units": "m s Hz Pa RMS W kg rad unless suffixed, exp(+j*omega*t), complex [re,im], dB SPL re 20 uPa; X right Y back Z up",
+      "unix_ms": 1798223364623
+    },
+    "method": "fem",
+    "ok": true,
+    "result": {
+      "bands": [
+        {
+          "hz": 40.0,
+          "min_to_max_lu_pivot": null,
+          "ppw": 98.14954576223629,
+          "pressure_pa": [
+            [
+              0.8577761822848073,
+              -0.5136665897203838
+            ],
+            [
+              0.6026613980314799,
+              -0.7979415627670241
+            ]
+          ],
+          "residual": 8.576074933698134e-11,
+          "spl_z_db": [
+            93.97780742920823,
+            93.97901571157419
+          ]
+        }
+      ],
+      "linear_solver": "gmres",
+      "max_edge_m": 0.08660254037844395,
+      "panels": 8000,
+      "sampling": "volume vertices",
+      "tetrahedra": 96000,
+      "unknowns": 18081
+    },
+    "schema": "roomtone.record/2.0",
+    "version": "2.0.0"
+  },
+  "sha256": "59963339acb80addea73b94a611cd561dcd6ca11753e4c6b66fc54218e22ea5f",
+  "elapsed_s": 0.3864755999529734,
+  "errors_pa": [
+    0.00019061119895116593,
+    8.025773850447448e-05
+  ],
+  "expected_pa": [
+    [
+      0.8579066946908386,
+      -0.5138055110687704
+    ],
+    [
+      0.6026346363792564,
+      -0.7980172272802395
+    ]
+  ]
+}

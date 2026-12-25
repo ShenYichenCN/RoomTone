@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "suite3": 1681,
+    "suite4": 1681,
+    "suite18": 1681,
+    "suite26": 1681,
+    "suite29": 1681,
+    "suite41": 1681
+  },
+  "failures": [],
+  "finish": {
+    "mode": "WebGL2",
+    "frames": 120,
+    "reason": ""
+  }
+}

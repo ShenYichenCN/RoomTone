@@ -1,0 +1,48 @@
+{
+  "0": {
+    "sha": "209a56bc0c7cebb8e6571f4f3b6ac3e2e044bbe2e6ad5983003ce502515ccb4d",
+    "ms": [
+      442.33099999999996,
+      445.6868,
+      447.0042,
+      442.5548
+    ],
+    "median": 445.6868,
+    "hash": "f88ddbac3ea455d9c29b0f615c2f8a8ae9a30b0a86c057b5a6fcb8a3d9636003",
+    "missing": {
+      "code": "invalid_input",
+      "message": "shell is not watertight: every directed edge needs exactly one inverse"
+    },
+    "overlap": {
+      "code": "invalid_input",
+      "message": "panels repeat and p0 overlap"
+    },
+    "crossing": {
+      "code": "invalid_input",
+      "message": "panels b and a cross; split at their intersection"
+    }
+  },
+  "1": {
+    "sha": "59963339acb80addea73b94a611cd561dcd6ca11753e4c6b66fc54218e22ea5f",
+    "ms": [
+      33.3706,
+      33.681200000000004,
+      33.413,
+      34.6312
+    ],
+    "median": 33.681200000000004,
+    "hash": "f88ddbac3ea455d9c29b0f615c2f8a8ae9a30b0a86c057b5a6fcb8a3d9636003",
+    "missing": {
+      "code": "invalid_input",
+      "message": "shell is not watertight: every directed edge needs exactly one inverse"
+    },
+    "overlap": {
+      "code": "invalid_input",
+      "message": "panels repeat and p0 overlap"
+    },
+    "crossing": {
+      "code": "invalid_input",
+      "message": "panels b and a cross; split at their intersection"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Crate files are verified byte by byte by Cargo. Preserve line endings.
+* -text
+*.dll binary
+*.ico binary
+*.png binary
+*.blb binary
+*.fst binary

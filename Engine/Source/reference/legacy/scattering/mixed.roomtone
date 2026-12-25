@@ -1,0 +1,117 @@
+{
+  "version": 2,
+  "name": "Scatter 1.10 - mixed",
+  "preset": "studio",
+  "room": {
+    "size": [
+      5,
+      6,
+      3
+    ],
+    "listener": [
+      3.75,
+      4.5,
+      1.7
+    ],
+    "yaw": 0,
+    "temp": 20,
+    "rays": 8192,
+    "bounces": 32,
+    "scatter": 0.29,
+    "walls": [
+      {
+        "material": "flat30",
+        "alpha": [
+          0.2,
+          0.35,
+          0.62
+        ]
+      },
+      {
+        "material": "flat30",
+        "alpha": [
+          0.2,
+          0.35,
+          0.62
+        ]
+      },
+      {
+        "material": "flat30",
+        "alpha": [
+          0.2,
+          0.35,
+          0.62
+        ]
+      },
+      {
+        "material": "flat30",
+        "alpha": [
+          0.2,
+          0.35,
+          0.62
+        ]
+      },
+      {
+        "material": "flat30",
+        "alpha": [
+          0.2,
+          0.35,
+          0.62
+        ]
+      },
+      {
+        "material": "flat30",
+        "alpha": [
+          0.2,
+          0.35,
+          0.62
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "demo-main",
+      "name": "主监听",
+      "pos": [
+        1.3,
+        1.76,
+        1.28
+      ],
+      "enabled": true,
+      "level": 0,
+      "stimulus": "clap",
+      "audioName": "",
+      "customAudio": null,
+      "device": {
+        "pattern": "omni",
+        "pitch": 0,
+        "yaw": 0,
+        "horizontal": 90,
+        "vertical": 60
+      }
+    }
+  ],
+  "selectedId": "demo-main",
+  "coincident": false,
+  "scene": {
+    "lateModel": "standard",
+    "faceScatter": [
+      0.75,
+      0.1,
+      0.2,
+      0,
+      0.95,
+      0.05
+    ],
+    "humidity": 50,
+    "pressure": 101.325,
+    "airEnabled": false,
+    "receiver": {
+      "pattern": "omni",
+      "pitch": 0
+    },
+    "objects": [],
+    "probes": []
+  }
+}

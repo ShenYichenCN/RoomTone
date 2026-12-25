@@ -1,0 +1,180 @@
+{
+  "schema": "roomtone.compute/2.0",
+  "method": "design",
+  "input": {
+    "baseline": {
+      "scene": {
+        "schema": "roomtone.scene/2.0",
+        "revision": "example-1",
+        "room": {
+          "size_m": [
+            7,
+            6,
+            3.5
+          ],
+          "walls": [
+            "surface",
+            "surface",
+            "surface",
+            "surface",
+            "surface",
+            "surface"
+          ]
+        },
+        "materials": [
+          {
+            "id": "surface",
+            "name": "surface",
+            "category": "ideal",
+            "evidence": {
+              "kind": "theory",
+              "reference": "RoomTone / explicit boundary condition",
+              "method": "prescribed model value",
+              "conditions": "homogeneous fluid, linear acoustics",
+              "applicability": "controlled calculation only",
+              "revision": "1",
+              "history": [
+                "Defined for the analytical example"
+              ],
+              "rights": "self-authored parameters",
+              "reviewed": true
+            },
+            "mounting": "plane",
+            "substrate": "specified response only",
+            "spectrum": {
+              "hz": [
+                1,
+                24000
+              ],
+              "alpha": [
+                0.2,
+                0.2
+              ],
+              "scatter": [
+                0.1,
+                0.1
+              ]
+            }
+          },
+          {
+            "id": "test35",
+            "name": "Analytical test boundary",
+            "category": "ideal",
+            "evidence": {
+              "kind": "theory",
+              "reference": "Prescribed theoretical alpha 0.35 and scattering 0.1 for regression only",
+              "method": "prescribed model value",
+              "conditions": "homogeneous fluid, linear acoustics",
+              "applicability": "controlled calculation only",
+              "revision": "1",
+              "history": [
+                "Defined for the analytical example"
+              ],
+              "rights": "self-authored parameters",
+              "reviewed": false
+            },
+            "mounting": "plane",
+            "substrate": "specified response only",
+            "spectrum": {
+              "hz": [
+                1,
+                24000
+              ],
+              "alpha": [
+                0.35,
+                0.35
+              ],
+              "scatter": [
+                0.1,
+                0.1
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "id": "s1",
+            "pos_m": [
+              1.1,
+              2.2,
+              1.3
+            ],
+            "drive": {
+              "kind": "reference_spl",
+              "db_spl": 80,
+              "distance_m": 1
+            },
+            "evidence": {
+              "kind": "theory",
+              "reference": "RoomTone / explicit source on-axis RMS strength",
+              "method": "prescribed model value",
+              "conditions": "homogeneous fluid, linear acoustics",
+              "applicability": "controlled calculation only",
+              "revision": "1",
+              "history": [
+                "Defined for the analytical example"
+              ],
+              "rights": "self-authored parameters",
+              "reviewed": true
+            }
+          }
+        ],
+        "receivers": [
+          {
+            "id": "r1",
+            "pos_m": [
+              4.1,
+              3.1,
+              1.6
+            ]
+          }
+        ],
+        "hz": [
+          1000
+        ],
+        "environment": {
+          "temperature_c": 20,
+          "humidity_pct": 50,
+          "pressure_kpa": 101.325
+        }
+      },
+      "settings": {
+        "method": "geometric",
+        "order": 1
+      }
+    },
+    "variants": [
+      {
+        "walls": [
+          "test35",
+          "test35",
+          "test35",
+          "test35",
+          "test35",
+          "test35"
+        ]
+      }
+    ],
+    "target_z_db": 78,
+    "target_rt_s": [
+      0.35
+    ],
+    "level_scale_db": 4,
+    "spread_scale_db": 1,
+    "rt_scale_s": 0.05,
+    "max_gain_db": 6,
+    "clarity": {
+      "config": {
+        "rays": 32768,
+        "order": 32,
+        "image_order": 2,
+        "radius_m": 0.32,
+        "duration_ms": 300
+      },
+      "c50_db": 8,
+      "c80_db": 12,
+      "scale_db": 3,
+      "max_change_db": 1.5
+    }
+  }
+}

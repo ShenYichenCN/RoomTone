@@ -1,0 +1,11 @@
+import {calculate} from './client.mjs';
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const scene:unknown=JSON.parse(readFileSync(new URL('../examples/patches.json',import.meta.url),'utf8'));
+const result=await calculate(process.argv[2],scene);
+const direct:number=result.pairs[0].direct.pressure[1];
+assert.equal(result.schema,'roomtone.result/1.1');
+assert.equal(result.grid.length,1681);
+assert.ok(result.pairs[0].early.some(p=>p.hits===3));
+assert.ok(direct>0&&direct<.0627971608);
+console.log(result.schema,result.grid.length,direct);

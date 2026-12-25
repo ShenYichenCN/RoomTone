@@ -1,0 +1,49 @@
+{
+  "schema": "roomtone.compute/2.0",
+  "method": "compare_measurements",
+  "input": {
+    "predicted_db": [
+      80,
+      83,
+      71,
+      73
+    ],
+    "observed_db": [
+      81,
+      84,
+      73,
+      73
+    ],
+    "standard_db": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "training": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "evidence": {
+      "kind": "theory",
+      "reference": "RoomTone / explicit source on-axis RMS strength",
+      "method": "prescribed model value",
+      "conditions": "homogeneous fluid, linear acoustics",
+      "applicability": "controlled calculation only",
+      "revision": "1",
+      "history": [
+        "Defined for the analytical example"
+      ],
+      "rights": "self-authored parameters",
+      "reviewed": true
+    }
+  }
+}

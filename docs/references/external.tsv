@@ -1,0 +1,7 @@
+﻿作者或机构	内容	URL	条件与单位	权利范围	证据
+J. B. Allen / D. A. Berkley	1979 JASA 矩形小室两点 IR，理论方法	https://doi.org/10.1121/1.382599	几何与时间，未导入代码或数据	仅书目与摘要核对，版权归原方	本轮联网核实，适用性参考
+HJ 2.4—2021，PDF 页18–28 / 印刷页15–25	附录A：点、线、面源；表A.2；地面、屏蔽、反射、气象边界	https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/pjjsdz/202203/W020220323705204679206.pdf	20°C 70%RH，dB/km	仅内部索引及派生量，原件许可按来源核定，未授权再分发	原档复用 2026-12-20 SHA256 917c2e7959a9a6f64957d6217f0eb32c4e02944fe27549caedec726bbd36d26f
+Acoustic Toolbox ISO 9613-1	相对湿度、饱和压、分子弛豫、dB/m；与导则表分列	https://acoustic-toolbox.readthedocs.io/en/latest/standards/iso_9613_1_1993/	温湿压，纯音 dB/m	仅内部索引及派生量，原件许可按来源核定，未授权再分发	原档复用 2026-12-20 SHA256 fc8723b8d2c8af1c1dbdcfb60df0441ead6eb55662e72eb7a22761ee865e1ed4
+python-acoustics 大气吸收实现	独立查单位与量纲，不复制代码	https://raw.githubusercontent.com/python-acoustics/python-acoustics/master/acoustics/standards/iso_9613_1_1993.py	空气模型单位 dB/m	仅内部索引及派生量，原件许可按来源核定，未授权再分发	原档复用 2026-12-20 SHA256 167f32776b00e8096006138647f71c9675b6b5b53613f62193ea1df1447f541f
+TU Berlin GRAS 原库	11 个基准场景及版本；测量文件与文档分离	https://depositonce.tu-berlin.de/items/19a794ad-0359-410e-bc9c-ad96df1434d5	场景1 单声道 RIR 44.1 kHz，dB、ms	仅内部索引及派生量，原件许可按来源核定，未授权再分发	原档复用 2026-12-20 SHA256 f0a80bb439f6cc78eba6243bfd623e4caf3c25894ea0eee3e4f42b82cb46790c
+GRAS Documentation PDF 第12–22页	场景1至11的几何、测试条件和数据范围	https://api-depositonce.tu-berlin.de/server/api/core/bitstreams/6a617dae-e679-49ff-b0cd-8ac9c86cef1d/content	几何与条件，m	仅内部索引及派生量，原件许可按来源核定，未授权再分发	原档复用 2026-12-20 SHA256 7d56d4233a7e4a3969ccb86df346c74cab8e07b4b984e1422f4b369e3c2385b2

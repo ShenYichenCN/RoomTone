@@ -1,0 +1,410 @@
+{
+  "schema": "roomtone.compute/2.0",
+  "method": "solve",
+  "input": {
+    "scene": {
+      "schema": "roomtone.scene/2.0",
+      "revision": "studio-simulated",
+      "room": {
+        "size_m": [
+          64,
+          84,
+          24
+        ],
+        "screens": [],
+        "open": true,
+        "partitions": [
+          {
+            "id": "ground",
+            "vertices_m": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                64,
+                0,
+                0
+              ],
+              [
+                64,
+                84,
+                0
+              ],
+              [
+                0,
+                84,
+                0
+              ]
+            ],
+            "material": "mat1"
+          },
+          {
+            "id": "barrier",
+            "vertices_m": [
+              [
+                7,
+                31,
+                0.05
+              ],
+              [
+                25,
+                31,
+                0.05
+              ],
+              [
+                25,
+                31,
+                2.4
+              ],
+              [
+                7,
+                31,
+                2.4
+              ]
+            ],
+            "material": "mat0"
+          }
+        ]
+      },
+      "materials": [
+        {
+          "id": "mat0",
+          "name": "通用内墙",
+          "category": "estimated",
+          "evidence": {
+            "kind": "estimate",
+            "reference": "Studio approximation wall",
+            "method": "manual mapping, 模拟",
+            "conditions": "uncalibrated",
+            "applicability": "simulation only",
+            "revision": "1",
+            "history": [
+              "Label Wall mapped to wall"
+            ],
+            "rights": "unverified",
+            "reviewed": false
+          },
+          "mounting": "unknown",
+          "substrate": "unknown",
+          "spectrum": {
+            "hz": [
+              125,
+              1000,
+              4000
+            ],
+            "alpha": [
+              0.14,
+              0.36,
+              0.62
+            ],
+            "scatter": [
+              0.1,
+              0.1,
+              0.1
+            ]
+          }
+        },
+        {
+          "id": "mat1",
+          "name": "示例隔断",
+          "category": "estimated",
+          "evidence": {
+            "kind": "estimate",
+            "reference": "Studio approximation panel",
+            "method": "manual mapping, 模拟",
+            "conditions": "uncalibrated",
+            "applicability": "simulation only",
+            "revision": "1",
+            "history": [
+              "Label Floor mapped to panel"
+            ],
+            "rights": "unverified",
+            "reviewed": false
+          },
+          "mounting": "unknown",
+          "substrate": "unknown",
+          "spectrum": {
+            "hz": [
+              125,
+              1000,
+              4000
+            ],
+            "alpha": [
+              0.14,
+              0.36,
+              0.62
+            ],
+            "scatter": [
+              0.1,
+              0.1,
+              0.1
+            ]
+          }
+        },
+        {
+          "id": "mat2",
+          "name": "通用内墙",
+          "category": "estimated",
+          "evidence": {
+            "kind": "estimate",
+            "reference": "Studio approximation wall",
+            "method": "manual mapping, 模拟",
+            "conditions": "uncalibrated",
+            "applicability": "simulation only",
+            "revision": "1",
+            "history": [
+              "Label Roof mapped to wall"
+            ],
+            "rights": "unverified",
+            "reviewed": false
+          },
+          "mounting": "unknown",
+          "substrate": "unknown",
+          "spectrum": {
+            "hz": [
+              125,
+              1000,
+              4000
+            ],
+            "alpha": [
+              0.14,
+              0.36,
+              0.62
+            ],
+            "scatter": [
+              0.1,
+              0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "s0",
+          "pos_m": [
+            18.56,
+            10.08,
+            2.1
+          ],
+          "drive": {
+            "kind": "reference_spl",
+            "db_spl": 80,
+            "distance_m": 1
+          },
+          "evidence": {
+            "kind": "theory",
+            "reference": "RoomTone / explicit source on-axis RMS strength",
+            "method": "prescribed model value",
+            "conditions": "homogeneous fluid, linear acoustics",
+            "applicability": "controlled calculation only",
+            "revision": "1",
+            "history": [
+              "Defined for the analytical example"
+            ],
+            "rights": "self-authored parameters",
+            "reviewed": true
+          }
+        },
+        {
+          "id": "s1",
+          "pos_m": [
+            27.52,
+            10.08,
+            2.1
+          ],
+          "drive": {
+            "kind": "reference_spl",
+            "db_spl": 80,
+            "distance_m": 1
+          },
+          "evidence": {
+            "kind": "theory",
+            "reference": "RoomTone / explicit source on-axis RMS strength",
+            "method": "prescribed model value",
+            "conditions": "homogeneous fluid, linear acoustics",
+            "applicability": "controlled calculation only",
+            "revision": "1",
+            "history": [
+              "Defined for the analytical example"
+            ],
+            "rights": "self-authored parameters",
+            "reviewed": true
+          }
+        },
+        {
+          "id": "s2",
+          "pos_m": [
+            36.48,
+            10.08,
+            2.1
+          ],
+          "drive": {
+            "kind": "reference_spl",
+            "db_spl": 80,
+            "distance_m": 1
+          },
+          "evidence": {
+            "kind": "theory",
+            "reference": "RoomTone / explicit source on-axis RMS strength",
+            "method": "prescribed model value",
+            "conditions": "homogeneous fluid, linear acoustics",
+            "applicability": "controlled calculation only",
+            "revision": "1",
+            "history": [
+              "Defined for the analytical example"
+            ],
+            "rights": "self-authored parameters",
+            "reviewed": true
+          }
+        },
+        {
+          "id": "s3",
+          "pos_m": [
+            45.44,
+            10.08,
+            2.1
+          ],
+          "drive": {
+            "kind": "reference_spl",
+            "db_spl": 80,
+            "distance_m": 1
+          },
+          "evidence": {
+            "kind": "theory",
+            "reference": "RoomTone / explicit source on-axis RMS strength",
+            "method": "prescribed model value",
+            "conditions": "homogeneous fluid, linear acoustics",
+            "applicability": "controlled calculation only",
+            "revision": "1",
+            "history": [
+              "Defined for the analytical example"
+            ],
+            "rights": "self-authored parameters",
+            "reviewed": true
+          }
+        }
+      ],
+      "receivers": [
+        {
+          "id": "r0",
+          "pos_m": [
+            14.72,
+            43.68,
+            1.35
+          ]
+        },
+        {
+          "id": "r1",
+          "pos_m": [
+            26.24,
+            43.68,
+            1.35
+          ]
+        },
+        {
+          "id": "r2",
+          "pos_m": [
+            37.76,
+            43.68,
+            1.35
+          ]
+        },
+        {
+          "id": "r3",
+          "pos_m": [
+            49.28,
+            43.68,
+            1.35
+          ]
+        },
+        {
+          "id": "r4",
+          "pos_m": [
+            14.72,
+            55.44,
+            1.35
+          ]
+        },
+        {
+          "id": "r5",
+          "pos_m": [
+            26.24,
+            55.44,
+            1.35
+          ]
+        },
+        {
+          "id": "r6",
+          "pos_m": [
+            37.76,
+            55.44,
+            1.35
+          ]
+        },
+        {
+          "id": "r7",
+          "pos_m": [
+            49.28,
+            55.44,
+            1.35
+          ]
+        },
+        {
+          "id": "r8",
+          "pos_m": [
+            14.72,
+            67.2,
+            1.35
+          ]
+        },
+        {
+          "id": "r9",
+          "pos_m": [
+            26.24,
+            67.2,
+            1.35
+          ]
+        },
+        {
+          "id": "r10",
+          "pos_m": [
+            37.76,
+            67.2,
+            1.35
+          ]
+        },
+        {
+          "id": "r11",
+          "pos_m": [
+            49.28,
+            67.2,
+            1.35
+          ]
+        }
+      ],
+      "hz": [
+        125,
+        1000,
+        4000
+      ],
+      "environment": {
+        "temperature_c": 20,
+        "humidity_pct": 50,
+        "pressure_kpa": 101.325,
+        "outdoor": true
+      }
+    },
+    "settings": {
+      "method": "geometric",
+      "order": 1
+    }
+  },
+  "options": {
+    "level": "L2",
+    "backend": "cpu"
+  },
+  "include_request": true
+}

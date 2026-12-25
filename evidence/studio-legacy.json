@@ -1,0 +1,127 @@
+{
+  "perf": {
+    "code": 0,
+    "ms": 9128,
+    "signal": null
+  },
+  "layouts": {
+    "code": 0,
+    "ms": 5701,
+    "signal": null
+  },
+  "editor": {
+    "code": 0,
+    "ms": 3589,
+    "signal": null
+  },
+  "decisions": {
+    "code": 0,
+    "ms": 3829,
+    "signal": null
+  },
+  "edge": {
+    "code": 0,
+    "ms": 5623,
+    "signal": null
+  },
+  "resources": {
+    "code": 0,
+    "ms": 10267,
+    "signal": null
+  },
+  "mix": {
+    "code": 0,
+    "ms": 2195,
+    "signal": null
+  },
+  "array": {
+    "code": 0,
+    "ms": 2281,
+    "signal": null
+  },
+  "model": {
+    "code": 0,
+    "ms": 3330,
+    "signal": null
+  },
+  "interop": {
+    "code": 0,
+    "ms": 6638,
+    "signal": null
+  },
+  "acoustic": {
+    "code": 0,
+    "ms": 1508,
+    "signal": null
+  },
+  "logbook": {
+    "code": 0,
+    "ms": 7573,
+    "signal": null
+  },
+  "recovery": {
+    "code": 0,
+    "ms": 6579,
+    "signal": null
+  },
+  "volume": {
+    "code": 0,
+    "ms": 3498,
+    "signal": null
+  },
+  "visual": {
+    "code": 0,
+    "ms": 6511,
+    "signal": null
+  },
+  "guide": {
+    "code": 0,
+    "ms": 1869,
+    "signal": null
+  },
+  "parity": {
+    "code": 0,
+    "ms": 1957,
+    "signal": null
+  },
+  "mesh-audit": {
+    "code": 0,
+    "ms": 2343,
+    "signal": null
+  },
+  "roomcheck": {
+    "code": 0,
+    "ms": 1145,
+    "signal": null
+  },
+  "showroom": {
+    "code": 0,
+    "ms": 5616,
+    "signal": null
+  },
+  "picking": {
+    "code": 0,
+    "ms": 2167,
+    "signal": null
+  },
+  "old-cases": {
+    "code": 0,
+    "ms": 2969,
+    "signal": null
+  },
+  "spaces": {
+    "code": 0,
+    "ms": 5188,
+    "signal": null
+  },
+  "tour": {
+    "code": 0,
+    "ms": 11352,
+    "signal": null
+  },
+  "shape-links": {
+    "code": 0,
+    "ms": 6774,
+    "signal": null
+  }
+}

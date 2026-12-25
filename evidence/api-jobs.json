@@ -1,0 +1,152 @@
+{
+  "info": {
+    "algorithms": [
+      {
+        "id": "direct@1",
+        "order": 0,
+        "owns": "specular/0",
+        "status": "Experimental"
+      },
+      {
+        "id": "image1@1",
+        "order": 1,
+        "owns": "specular/1",
+        "status": "Experimental"
+      },
+      {
+        "id": "image2@1",
+        "order": 2,
+        "owns": "specular/2",
+        "status": "Experimental"
+      },
+      {
+        "id": "image3@1",
+        "order": 3,
+        "owns": "specular/3",
+        "status": "Experimental"
+      },
+      {
+        "id": "image4@1",
+        "order": 4,
+        "owns": "specular/4",
+        "status": "Experimental"
+      }
+    ],
+    "analysis": "roomtone.analysis/1.0",
+    "api": "1.1",
+    "batch_direct": "roomtone_direct_batch_v1",
+    "coverage": "roomtone.coverage/1.0",
+    "engine": "2.0.0",
+    "ir": "roomtone.ir/1.0",
+    "ir_max_bytes": 25165824,
+    "max_input_bytes": 1048576,
+    "pcm": "roomtone.pcm/1",
+    "polar": "roomtone.polar/1",
+    "scene": "roomtone.scene/1.0",
+    "scenes": [
+      "roomtone.scene/1.0",
+      "roomtone.scene/1.1"
+    ],
+    "status": "Experimental",
+    "stream": "roomtone.stream/1",
+    "tones": "roomtone.tones/1",
+    "transport": "roomtone.transport/1.0"
+  },
+  "progress": {
+    "bytes": 0,
+    "cache_hit": false,
+    "code": "",
+    "done": 5738,
+    "elapsed_ms": 0.0,
+    "encode_ms": 0.0,
+    "error": "",
+    "grid_hit": false,
+    "id": 1,
+    "priority": 0,
+    "queue_ms": 0.2115,
+    "state": "running",
+    "total": 40403
+  },
+  "cancelled": {
+    "bytes": 0,
+    "cache_hit": false,
+    "code": "cancelled",
+    "done": 7285,
+    "elapsed_ms": 76.9921,
+    "encode_ms": 0.0,
+    "error": "",
+    "grid_hit": false,
+    "id": 1,
+    "priority": 0,
+    "queue_ms": 0.2115,
+    "state": "cancelled",
+    "total": 40403
+  },
+  "concurrent": {
+    "bytes": 11542203,
+    "cache_hit": false,
+    "code": "",
+    "done": 40403,
+    "elapsed_ms": 229.2729,
+    "encode_ms": 18.426499999999997,
+    "error": "",
+    "grid_hit": false,
+    "id": 2,
+    "priority": 0,
+    "queue_ms": 0.2884,
+    "state": "done",
+    "total": 40403
+  },
+  "invalid": [
+    "S1 的 X 坐标 m 值 0.1 超出 0.15 至 7.85",
+    "场景格式错误 unknown field `junk`, expected one of `schema`, `room`, `materials`, `sources`, `receivers`, `screens`, `grid`, `algorithms`, `threads`, `physics` at line 1 column 1227",
+    "仅支持 box，scene/1.0 无 physics，scene/1.1 必须含 physics",
+    "没有可读取的结果",
+    "任务不存在或已淘汰"
+  ],
+  "cache": {
+    "bytes": 485153,
+    "cache_hit": true,
+    "code": "",
+    "done": 1682,
+    "elapsed_ms": 0.0,
+    "encode_ms": 0.0,
+    "error": "",
+    "grid_hit": false,
+    "id": 5,
+    "priority": 0,
+    "queue_ms": 0.0,
+    "state": "done",
+    "total": 1682
+  },
+  "changed": {
+    "bytes": 485550,
+    "cache_hit": false,
+    "code": "",
+    "done": 1682,
+    "elapsed_ms": 1.3166,
+    "encode_ms": 0.6332,
+    "error": "",
+    "grid_hit": false,
+    "id": 6,
+    "priority": 0,
+    "queue_ms": 0.1004,
+    "state": "done",
+    "total": 1682
+  },
+  "queued": {
+    "bytes": 0,
+    "cache_hit": false,
+    "code": "",
+    "done": 0,
+    "elapsed_ms": 0.0,
+    "encode_ms": 0.0,
+    "error": "",
+    "grid_hit": false,
+    "id": 3,
+    "priority": 2,
+    "queue_ms": 0.0,
+    "state": "queued",
+    "total": 1682
+  }
+}
