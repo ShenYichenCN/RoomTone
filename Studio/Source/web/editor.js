@@ -38,7 +38,9 @@ function editor(){
  fields('editor',[['指向性',d,'pattern',Object.keys(labels),editor,x=>labels[x]],['朝向 °',d,'yaw'],['俯仰 °',d,'pitch']]);
  if(s.sources.includes(a)){
  sourceExtras(a);
- fields('editor',[['声源增益 dB',a,'level_db']]);subhead('editor','各频带附加增益 dB');vector('editor',a.spectrum_db,freq)
+ const gainStart=$('editor').children.length;
+ fields('editor',[['声源增益 dB',a,'level_db']]);subhead('editor','各频带附加增益 dB');vector('editor',a.spectrum_db,freq);
+ for(const el of [...$('editor').children].slice(gainStart))el.classList.add('advanced')
  }
  if(d.pattern==='speaker'){subhead('editor','水平覆盖角 °');vector('editor',d.horizontal,freq);subhead('editor','垂直覆盖角 °');vector('editor',d.vertical,freq)}
  }else{

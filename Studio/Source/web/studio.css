@@ -195,3 +195,18 @@ body:not([data-tier=basic]) #plainResult{display:none}
 
 #arrayView .cluster #arrayQuery{width:auto;flex:1 1 140px;min-width:120px}
 
+
+
+/* 普通模式：只保留 选房间 → 摆设备 → 计算 → 读结果 → 试听 */
+body[data-tier=basic] :is(#aeOpen,#openLevels,#myTemplates,#reset,#recover,#save,#export,#labOpen,.views,.scope,.strip,#savePlot,.scale select,#chooseAudio,#linkAudio,#unlink,#abortMedia,#repeat,#wet,#outputAudio,#outputLabel,#mat,#storage,#transportPanel,#pressurePreview,#editor details.sourceGeometry,#mute,#spaceTools,#editBar){display:none!important}
+body[data-tier=basic] .deck .cluster label:has(#repeat),
+body[data-tier=basic] .deck .cluster label:has(#wet){display:none!important}
+body[data-tier=basic] #room .fields:has(>label>input[aria-label="温度 °C"]){display:none!important}
+body[data-tier=basic] #editor label:has(>input[aria-label="俯仰 °"]),
+body[data-tier=basic] #editor label:has(>input[aria-label="声源名称"]),
+body[data-tier=basic] #editor .fields:has(>label>input[aria-label="声源增益 dB"]){display:none!important}
+body[data-tier=basic] #editor .fields:has(>label>input[aria-label="俯仰 °"]){grid-template-columns:repeat(2,minmax(0,1fr))}
+body[data-tier=basic] #run{padding:9px 26px;font-size:14px}
+#quickStart .tierNote{margin-left:auto;font-style:normal;font-size:12px;color:#2f6a6d}
+body[data-tier=basic] #quickStart #hideSteps{margin-left:0}
+@media(max-width:750px){#quickStart .tierNote{display:none}}

@@ -2,7 +2,7 @@
 ;(()=>{
  const guide=document.createElement('div')
  guide.id='quickStart'
- guide.innerHTML='<strong>从哪里开始</strong><button id="stepRoom">选房间</button><button id="stepSetup">摆设备</button><button id="stepLook">读结果</button><button id="hideSteps" aria-label="收起引导">收起</button>'
+ guide.innerHTML='<strong>从哪里开始</strong><button id="stepRoom">选房间</button><button id="stepSetup">摆设备</button><button id="stepLook">读结果</button><em class="tierNote">材料、反射阶数、双耳试听与导出在「进阶模式」</em><button id="hideSteps" aria-label="收起引导">收起</button>'
  document.querySelector('main').before(guide)
  const stepButton=document.createElement('button')
  stepButton.id='showSteps';stepButton.textContent='入门';$('tier').after(stepButton)

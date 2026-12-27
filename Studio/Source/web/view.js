@@ -28,7 +28,7 @@ function readings(){
  const rows=[['直达声',fmt(r.direct[band])+' dB'],['合并反射',fmt(r.early[band])+' dB'],['合计',fmt(r.total[band])+' dB']];
  const pathRows=[['该源贡献 · 当前模式',fmt(chosen.contribution[mode()][band])+' dB'],['几何距离',v.geometric_m.toFixed(3)+' m'],['传播时间',v.delay_ms.toFixed(3)+' ms'],['穿越隔断',v.hits+' 次'],['隔断损失',v.loss_db[band].toFixed(1)+' dB'],['相对声压',v.pressure[band].toPrecision(5)]];
  const list=a=>'<div class="metrics">'+a.map(([l,x])=>'<div><span>'+l+'</span><b>'+x+'</b></div>').join('')+'</div>';
- el.innerHTML='<div class="read"><div>'+freq[band]+' · '+$('mode').selectedOptions[0].textContent+'</div><strong>'+fmt(powers[band])+'</strong><b>dB</b>'+meter+'</div><h3>全部声源</h3>'+list(rows)+'<div class="pair"><b>分源与直达路径</b><select id="source" aria-label="路径声源"></select></div>'+list(pathRows);
+ el.innerHTML='<div class="read"><div>'+freq[band]+' · '+$('mode').selectedOptions[0].textContent+'</div><strong>'+fmt(powers[band])+'</strong><b>dB</b>'+meter+'</div><h3>全部声源</h3>'+list(rows)+'<div class="advanced"><div class="pair"><b>分源与直达路径</b><select id="source" aria-label="路径声源"></select></div>'+list(pathRows)+'</div>';
  opts($('source'),paths.map(x=>x.source),chosen.source);$('source').onchange=()=>{sourceId=$('source').value;readings();draw();refreshAnalysis()}
 }
 function paint(tile){
